@@ -1,0 +1,1369 @@
+<!doctype html>
+<html lang="es-PE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Solsticio Perú · Energía solar para dejar de alquilar tu luz</title>
+    <meta
+      name="description"
+      content="Energía solar fotovoltaica en el Perú para hogares, comercios, agroindustria y almacenes. Simula tu ahorro en Soles, calcula tu retorno y solicita un estudio con dron gratis."
+    />
+    <meta name="theme-color" content="#080d11" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script defer src="./assets/index-4C2JrzAE.js"></script>
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">Ir al contenido</a>
+
+    <!-- ================= NAVEGACIÓN + RELOJ SOLAR EN VIVO ================= -->
+    <header class="nav is-sem-relogio" id="nav">
+      <div class="nav__barra">
+        <div class="nav__inicio">
+          <a class="nav__marca" href="#hero" aria-label="Solsticio Energía Solar Perú, volver al inicio">
+            <span class="marca-solsticio">
+              <svg class="marca-solsticio__sol" viewBox="0 0 28 28" aria-hidden="true">
+                <polygon class="sol-prisma" points="14,3 22,8 25,14 22,20 14,25 6,20 3,14 6,8" />
+                <circle class="sol-disco" cx="14" cy="14" r="4.2" />
+                <g class="sol-rayos">
+                  <line x1="14" y1="1" x2="14" y2="5" />
+                  <line x1="14" y1="23" x2="14" y2="27" />
+                  <line x1="1" y1="14" x2="5" y2="14" />
+                  <line x1="23" y1="14" x2="27" y2="14" />
+                </g>
+              </svg>
+              solsticio
+            </span>
+            <span class="nav__marca-sub mono">Solar · Perú</span>
+          </a>
+          <p class="relogio" aria-hidden="true">
+            <span class="relogio__sol"></span>
+            <span data-relogio="hora">05:45</span>
+            <span class="relogio__sep">/</span>
+            <span data-relogio="potencia">0,0 kW</span>
+            <span class="relogio__sep">/</span>
+            <span>hoy <span data-relogio="hoje">0,0 kWh</span></span>
+          </p>
+        </div>
+
+        <nav class="nav__links" aria-label="Principal">
+          <a href="#simulador">Simulador</a>
+          <a href="#dia">Cómo funciona</a>
+          <a href="#projetos">Proyectos</a>
+          <a href="#investimento">Inversión</a>
+        </nav>
+
+        <div class="nav__acoes">
+          <a class="btn btn--sm nav__cta" href="#simulador" data-magnetico="0.2">
+            <span class="btn__rotulo">Simular mi ahorro</span>
+          </a>
+          <button class="nav__menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+            <span class="sr-only">Abrir menú</span>
+            <span class="nav__menu-linhas" aria-hidden="true"><i></i><i></i></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="nav__menu" id="menu">
+        <nav class="nav__menu-links" aria-label="Menú">
+          <a href="#simulador"><span class="mono" aria-hidden="true">03</span>Simulador</a>
+          <a href="#dia"><span class="mono" aria-hidden="true">04</span>Cómo funciona</a>
+          <a href="#obra"><span class="mono" aria-hidden="true">06</span>Instalación</a>
+          <a href="#projetos"><span class="mono" aria-hidden="true">08</span>Proyectos</a>
+          <a href="#investimento"><span class="mono" aria-hidden="true">09</span>Inversión</a>
+          <a href="#faq"><span class="mono" aria-hidden="true">10</span>Dudas</a>
+        </nav>
+        <div class="nav__menu-pe">
+          <a class="btn nav__menu-cta" data-whatsapp="¡Hola! Quiero solicitar una cotización de energía solar en Perú con Solsticio.">
+            <span class="btn__rotulo">Pedir estudio por WhatsApp</span>
+          </a>
+          <p class="nav__menu-nota mono">Visita técnica gratuita · proyecto en 48 h</p>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <!-- ================= 01 · HERO (Escena 3D WebGL + Capítulos por Scroll) ================= -->
+      <section class="sec hero" id="hero" aria-labelledby="hero-titulo">
+        <div class="hero__palco">
+          <div class="hero__ceu" aria-hidden="true"></div>
+          <canvas class="hero__cena" aria-hidden="true"></canvas>
+
+          <div class="hero__reserva" aria-hidden="true">
+            <svg class="hero__reserva-placa" viewBox="0 0 226 472" role="presentation">
+              <defs>
+                <pattern id="hero-celulas" x="7" y="7" width="35.4" height="18.6" patternUnits="userSpaceOnUse">
+                  <rect width="34" height="17.6" rx="0.6" fill="#0d1530" />
+                  <path d="M5 0v17.6M11 0v17.6M17 0v17.6M23 0v17.6M29 0v17.6" stroke="#9aa6bb" stroke-width="0.35" opacity="0.7" />
+                </pattern>
+              </defs>
+              <rect x="0.5" y="0.5" width="225" height="471" rx="3" fill="#b9bec6" />
+              <rect x="7" y="7" width="212" height="223" fill="url(#hero-celulas)" />
+              <rect x="7" y="242" width="212" height="223" fill="url(#hero-celulas)" />
+            </svg>
+          </div>
+
+          <svg class="hero__anota-linhas" aria-hidden="true">
+            <path class="hero__anota-guia" d="" />
+            <circle class="hero__anota-alvo" r="3.5" cx="-20" cy="-20" />
+            <path class="hero__cota hero__cota--comp" d="" />
+            <path class="hero__cota hero__cota--larg" d="" />
+            <path class="hero__cota hero__cota--x" d="" />
+            <path class="hero__cota hero__cota--z" d="" />
+          </svg>
+          <div class="hero__anota hero__anota--placa mono" aria-hidden="true">
+            <b>Panel 610&nbsp;W</b>
+            <span>N-type TOPCon · bifacial</span>
+            <span>144 semicélulas · 22,6%</span>
+          </div>
+          <p class="hero__anota hero__anota--medida hero__anota--comp mono num" aria-hidden="true">2,38&nbsp;m</p>
+          <p class="hero__anota hero__anota--medida hero__anota--larg mono num" aria-hidden="true">1,13&nbsp;m</p>
+          <p class="hero__anota hero__anota--medida hero__anota--x mono num" aria-hidden="true">8,06&nbsp;m</p>
+          <p class="hero__anota hero__anota--medida hero__anota--z mono num" aria-hidden="true">4,78&nbsp;m</p>
+          <p class="hero__anota hero__anota--total mono num" aria-hidden="true">14 × 610&nbsp;W = <b>8,54&nbsp;kWp</b> · 38&nbsp;m²</p>
+
+          <div class="wrap grade hero__grade">
+            <div class="hero__texto">
+              <p class="rotulo hero__rotulo hero__entra"><span class="hero__rotulo-sol" aria-hidden="true"></span>Ingeniería solar · Perú</p>
+
+              <div class="hero__titulos">
+                <h1 class="display hero__titulo hero__titulo--a" id="hero-titulo">
+                  <span class="hero__linha"><span>Deja de</span></span>
+                  <span class="hero__linha"><span>alquilar tu</span></span>
+                  <span class="hero__linha"><span><span class="sol">energía</span>.</span></span>
+                </h1>
+                <p class="display hero__titulo hero__titulo--b" aria-hidden="true">
+                  <span class="hero__linha"><span><span class="sol num">14</span> paneles.</span></span>
+                  <span class="hero__linha"><span><span class="sol num">8,5</span> kWp.</span></span>
+                  <span class="hero__linha hero__linha--frase"><span>La energía de tu casa, tuya.</span></span>
+                </p>
+              </div>
+
+              <div class="hero__leads hero__entra">
+                <p class="lead hero__lead hero__lead--a">Tu techo genera la electricidad de tu hogar durante 30&nbsp;años. El dinero que hoy se va en el recibo mensual se queda en tu patrimonio.</p>
+                <p class="lead hero__lead hero__lead--b" aria-hidden="true">
+                  En Lima, 14 paneles de 610&nbsp;W generan cerca de <b class="num">1.010&nbsp;kWh</b> al mes: suficiente para un recibo de <b class="num">S/&nbsp;480</b>.
+                </p>
+              </div>
+
+              <div class="hero__acoes hero__entra">
+                <a class="btn" href="#simulador" data-magnetico="0.25">
+                  <span class="btn__rotulo">Simular mi ahorro</span>
+                  <svg class="btn__seta" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h11m-4.5-4.5L15 10l-4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                </a>
+                <a class="btn btn--linha" data-whatsapp="¡Hola! Quiero agendar una visita técnica gratuita en Perú para evaluar mi techo.">
+                  <span class="btn__rotulo">Solicitar visita técnica</span>
+                </a>
+              </div>
+
+              <p class="hero__prova hero__entra">
+                <span><b class="num">1.400+</b> sistemas en Perú</span><i aria-hidden="true"></i><span><b class="num">12</b> MWp</span><i aria-hidden="true"></i><span>nota <b class="num">4,9</b></span>
+              </p>
+            </div>
+          </div>
+
+          <div class="wrap hero__hud" aria-hidden="true">
+            <dl class="hero__leituras">
+              <div class="hero__leitura"><dt class="mono">Hora</dt><dd class="num"><span data-hud="hora">05:30</span></dd></div>
+              <div class="hero__leitura hero__leitura--irr"><dt class="mono">Irradiancia</dt><dd class="num"><span data-hud="irr">0</span><small>W/m²</small></dd></div>
+              <div class="hero__leitura"><dt class="mono">Potencia</dt><dd class="num"><span data-hud="kw">0,0</span><small>kW</small></dd></div>
+              <div class="hero__leitura hero__leitura--celulas"><dt class="mono">Células activas</dt><dd class="num"><span data-hud="celulas">0</span><small>/144</small></dd></div>
+            </dl>
+            <div class="hero__regua">
+              <ol class="hero__capitulos mono">
+                <li data-cap="0">Madrugada</li>
+                <li data-cap="1">Amanecer</li>
+                <li data-cap="2">Células</li>
+                <li data-cap="3">Techo</li>
+              </ol>
+              <div class="hero__trilho"><i class="hero__trilho-fill"></i><i class="hero__trilho-sol"></i></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 02 · EL RECIBO DE LUZ (Ticket térmico animado en Soles) ================= -->
+      <section class="sec conta" id="conta" aria-labelledby="conta-titulo">
+        <div class="conta__palco">
+          <div class="wrap grade conta__grade">
+            <div class="conta__esq">
+              <p class="rotulo conta__rotulo"><b>02</b> El recibo de luz</p>
+
+              <div class="conta__titulos">
+                <h2 class="display t-2 conta__titulo" id="conta-titulo" data-split>El recibo de luz es un alquiler que nunca termina.</h2>
+                <p class="display t-2 conta__ponte">¿Y si ese dinero pagara algo que es <span class="sol">tuyo</span>?</p>
+              </div>
+
+              <p class="conta__premissa mono">Recibo de S/ 480 al mes · reajuste tarifario estimado de 6% anual</p>
+
+              <div class="conta__placar">
+                <p class="conta__placar-rotulo mono">Total pagado a la concesionaria en 25 años</p>
+                <p class="conta__total display num">
+                  <span class="conta__valor" data-conta="total">S/ 316.017</span>
+                </p>
+                <div class="conta__regua" aria-hidden="true">
+                  <span class="conta__regua-ano mono" data-conta="regua-ano">2050</span>
+                  <ol class="conta__marcas"></ol>
+                  <span class="conta__regua-pe mono"><span>2026</span><span>2050</span></span>
+                </div>
+                <dl class="conta__dados">
+                  <div><dt class="mono">Año</dt><dd class="num" data-conta="ano">2050</dd></div>
+                  <div><dt class="mono">Recibo del mes</dt><dd class="num" data-conta="mes">S/ 1.943</dd></div>
+                  <div><dt class="mono">Tarifa</dt><dd class="num"><span data-conta="tarifa">S/ 3,16</span><small>/kWh</small></dd></div>
+                </dl>
+              </div>
+
+              <ol class="conta__frases">
+                <li class="conta__frase"><span class="conta__frase-n mono" aria-hidden="true">01</span><span class="display">La tarifa eléctrica sube cada año.</span></li>
+                <li class="conta__frase"><span class="conta__frase-n mono" aria-hidden="true">02</span><span class="display">Aire, terma y equipos encarecen el mes.</span></li>
+                <li class="conta__frase"><span class="conta__frase-n mono" aria-hidden="true">03</span><span class="display">Y nada de ese gasto vuelve para ti.</span></li>
+              </ol>
+
+              <div class="conta__acao">
+                <a class="btn conta__btn" href="#simulador" data-magnetico="0.18">
+                  <span class="btn__rotulo">Simular mi ahorro</span>
+                  <svg class="btn__seta" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5" /></svg>
+                </a>
+                <p class="conta__acao-nota mono">30 segundos · sin registro</p>
+              </div>
+            </div>
+
+            <div class="conta__dir">
+              <div class="conta__impressora">
+                <div class="conta__janela">
+                  <article class="conta__papel" aria-label="Estado de recibos eléctricos proyectado a 25 años">
+                    <header class="conta__cab">
+                      <p class="conta__cab-titulo"><span class="conta__cab-a">Recibo de electricidad</span><span class="conta__cab-b">suministro residencial</span></p>
+                      <p class="conta__cab-sub">Concesionaria de distribución local</p>
+                      <dl class="conta__cab-dados">
+                        <div><dt>N.° Suministro</dt><dd>1048293-7</dd></div>
+                        <div><dt>Opción tarifaria</dt><dd>BT5B Residencial</dd></div>
+                        <div><dt>Consumo medio</dt><dd>615 <span class="un">kWh</span>/mes</dd></div>
+                        <div><dt>Recibo en 2026</dt><dd>S/ 480,00/mes</dd></div>
+                        <div><dt>Incremento anual</dt><dd>6,0% al año</dd></div>
+                      </dl>
+                    </header>
+
+                    <table class="conta__tabela">
+                      <thead>
+                        <tr><th scope="col">Año</th><th scope="col">S//kWh</th><th scope="col"><span class="sr-only">Barra</span></th><th scope="col">Total año</th></tr>
+                      </thead>
+                      <tbody data-conta="linhas"></tbody>
+                    </table>
+                    <p class="conta__salto">Resumen cada 4 años</p>
+
+                    <footer class="conta__rodape">
+                      <dl class="conta__soma">
+                        <div class="conta__soma-total"><dt>Total en 25 años</dt><dd><span data-conta="total-cupom">S/ 316.017,00</span></dd></div>
+                        <div><dt>Energía en propiedad</dt><dd>0 <span class="un">kWh</span></dd></div>
+                        <div><dt>Patrimonio generado</dt><dd>S/ 0,00</dd></div>
+                      </dl>
+                      <svg class="conta__barras" viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true">
+                        <path d="M0 0h2v40h-2zM5 0h1v40h-1zM9 0h4v40h-4zM16 0h2v40h-2zM22 0h3v40h-3zM28 0h2v40h-2zM34 0h4v40h-4zM42 0h1v40h-1zM46 0h3v40h-3zM53 0h2v40h-2zM59 0h4v40h-4zM67 0h1v40h-1zM72 0h3v40h-3zM79 0h2v40h-2zM85 0h4v40h-4zM93 0h2v40h-2zM99 0h3v40h-3zM106 0h1v40h-1zM111 0h4v40h-4zM119 0h2v40h-2zM125 0h3v40h-3zM132 0h2v40h-2zM138 0h4v40h-4zM146 0h1v40h-1zM151 0h3v40h-3zM158 0h2v40h-2zM164 0h4v40h-4zM172 0h2v40h-2zM178 0h3v40h-3zM185 0h1v40h-1zM190 0h4v40h-4zM198 0h2v40h-2zM204 0h3v40h-3zM211 0h2v40h-2zM217 0h4v40h-4zM225 0h1v40h-1zM230 0h3v40h-3zM237 0h2v40h-2zM243 0h4v40h-4zM251 0h2v40h-2zM257 0h3v40h-3zM264 0h2v40h-2zM270 0h4v40h-4zM278 0h1v40h-1zM283 0h3v40h-3zM290 0h2v40h-2zM296 0h4v40h-4z" />
+                      </svg>
+                      <p class="conta__digitavel" aria-hidden="true">10482937000 3 16017000100 2 00045182273 0 20502612250 9</p>
+                      <p class="conta__nota">Proyección referencial · reajuste tarifario constante</p>
+                    </footer>
+
+                    <span class="conta__carimbo-sombra" aria-hidden="true"></span>
+                    <p class="conta__carimbo" data-conta="carimbo">
+                      <span class="conta__carimbo-topo" aria-hidden="true">Pagado · 2026 a 2050</span>
+                      <span class="conta__carimbo-txt"><span data-conta="carimbo-mil">S/ 316 mil</span> pagados.<br />Nada es tuyo.</span>
+                    </p>
+                  </article>
+                </div>
+
+                <div class="conta__fenda" aria-hidden="true">
+                  <span class="conta__fenda-led"></span>
+                  <span class="conta__fenda-txt mono">Emisión anual</span>
+                  <span class="conta__fenda-linha mono"><span data-conta="linha">25</span>/25</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 03 · SIMULADOR SOLAR PERÚ ================= -->
+      <section class="sec sec--clara sim" id="simulador" aria-labelledby="sim-titulo">
+        <div class="wrap">
+          <header class="sim__cabeca grade">
+            <div class="sim__cabeca-esq">
+              <p class="rotulo" data-reveal><b>03</b> Simulador</p>
+              <h2 class="display sim__titulo" id="sim-titulo" data-split>¿Cuánto paga el <span class="sol">sol</span> de tu recibo?</h2>
+            </div>
+            <p class="lead sim__lead" data-reveal data-reveal-delay=".15">
+              Ingresa cuánto pagas de luz al mes. El plano del techo se llena de paneles al instante y cada cifra se recalcula con la radiación solar de tu departamento en el Perú.
+            </p>
+          </header>
+
+          <div class="sim__console grade">
+            <div class="sim__painel">
+              <form class="sim__controles" aria-label="Datos de simulación" novalidate>
+                <div class="sim__campo sim__campo--conta">
+                  <div class="sim__campo-topo">
+                    <label class="sim__rot mono" for="sim-valor"><b>01</b> Tu recibo de luz al mes</label>
+                    <span class="sim__dica mono" aria-hidden="true">promedio mensual</span>
+                  </div>
+                  <div class="sim__valor">
+                    <span class="sim__moeda" aria-hidden="true">S/</span>
+                    <input class="sim__entrada display num" id="sim-valor" type="text" inputmode="numeric" autocomplete="off" value="480" />
+                    <span class="sim__mes" aria-hidden="true">/mes</span>
+                  </div>
+                  <div class="sim__faixa-caixa">
+                    <input class="sim__faixa" id="sim-faixa" type="range" min="0" max="1000" step="1" value="230" aria-label="Monto promedio del recibo de luz" />
+                    <div class="sim__regua" aria-hidden="true"></div>
+                  </div>
+                </div>
+
+                <div class="sim__campo">
+                  <div class="sim__campo-topo">
+                    <label class="sim__rot mono" for="sim-uf"><b>02</b> Departamento del Perú</label>
+                    <span class="sim__dica mono" aria-hidden="true"><span class="sim__hsp-txt">4,8</span> h de sol pico al día</span>
+                  </div>
+                  <div class="sim__select">
+                    <select id="sim-uf"></select>
+                    <svg class="sim__chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" /></svg>
+                  </div>
+                  <div class="sim__hsp" aria-hidden="true">
+                    <span class="sim__hsp-trilho"><i class="sim__hsp-marca"></i></span>
+                    <span class="sim__hsp-pontas mono"><span>4,3 h</span><span>6,1 h</span></span>
+                  </div>
+                </div>
+
+                <div class="sim__campo">
+                  <div class="sim__campo-topo">
+                    <span class="sim__rot mono" id="sim-rot-imovel"><b>03</b> Tipo de inmueble</span>
+                  </div>
+                  <div class="sim__seg" role="group" aria-labelledby="sim-rot-imovel" data-grupo="imovel">
+                    <span class="sim__pilula" aria-hidden="true"></span>
+                    <button class="sim__op" type="button" data-valor="casa" aria-pressed="true">Casa</button>
+                    <button class="sim__op" type="button" data-valor="comercio" aria-pressed="false">Comercio</button>
+                    <button class="sim__op" type="button" data-valor="industria" aria-pressed="false">Industria</button>
+                    <button class="sim__op" type="button" data-valor="rural" aria-pressed="false">Fundo</button>
+                  </div>
+                </div>
+
+                <div class="sim__campo">
+                  <div class="sim__campo-topo">
+                    <span class="sim__rot mono" id="sim-rot-telhado"><b>04</b> Dónde van los paneles</span>
+                  </div>
+                  <div class="sim__seg sim__seg--icones" role="group" aria-labelledby="sim-rot-telhado" data-grupo="telhado">
+                    <span class="sim__pilula" aria-hidden="true"></span>
+                    <button class="sim__op" type="button" data-valor="ceramico" aria-pressed="true">
+                      <svg viewBox="0 0 20 14" aria-hidden="true"><path d="M1 12c1.5-3 3-3 4.5 0s3 3 4.5 0 3-3 4.5 0 3 3 4.5 0M1 6c1.5-3 3-3 4.5 0s3 3 4.5 0 3-3 4.5 0 3 3 4.5 0" /></svg>
+                      Teja
+                    </button>
+                    <button class="sim__op" type="button" data-valor="metalico" aria-pressed="false">
+                      <svg viewBox="0 0 20 14" aria-hidden="true"><path d="M1 13V3l3-2 3 2v10M7 13V3l3-2 3 2v10M13 13V3l3-2 3 2v10" /></svg>
+                      Aluzinc
+                    </button>
+                    <button class="sim__op" type="button" data-valor="laje" aria-pressed="false">
+                      <svg viewBox="0 0 20 14" aria-hidden="true"><path d="M1 13h18M2 13V9h16v4M5 9l4-5h6l-4 5" /></svg>
+                      Azotea
+                    </button>
+                    <button class="sim__op" type="button" data-valor="solo" aria-pressed="false">
+                      <svg viewBox="0 0 20 14" aria-hidden="true"><path d="M1 13h18M3 9l6-6h8l-6 6zM7 9v4M13 7v6" /></svg>
+                      Suelo
+                    </button>
+                  </div>
+                </div>
+              </form>
+
+              <div class="sim__acao">
+                <p class="sim__proposta mono"><span class="sim__proposta-txt">9 paneles · 5,49 kWp · S/ 17.000</span></p>
+                <a class="btn sim__cta" data-whatsapp="¡Hola! Hice la simulación en Solsticio Perú y quiero recibir mi propuesta." data-magnetico="0.12">
+                  <span class="btn__rotulo">Recibir estudio por WhatsApp</span>
+                  <svg class="btn__seta" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" /></svg>
+                </a>
+                <p class="sim__aviso">Estimación referencial en Soles. La propuesta final se entrega tras la inspección técnica.</p>
+              </div>
+            </div>
+
+            <div class="sim__saida">
+              <div class="sim__prancheta">
+                <div class="sim__folhas" aria-hidden="true"><span></span><span></span></div>
+                <figure class="sim__folha">
+                  <svg class="sim__svg" viewBox="0 0 1000 650" role="img" aria-labelledby="sim-svg-titulo sim-svg-desc">
+                    <title id="sim-svg-titulo">Plano del techo con los paneles de la simulación</title>
+                    <desc id="sim-svg-desc">Techo visto en planta con paneles solares de 610 W.</desc>
+                  </svg>
+                  <div class="sim__vezes" aria-hidden="true">
+                    <b class="sim__vezes-n display num">×2</b>
+                    <span class="sim__vezes-txt mono">bloques como este</span>
+                  </div>
+                </figure>
+
+                <dl class="sim__ficha">
+                  <div class="sim__item"><dt class="mono">Paneles</dt><dd><span class="sim__n display num" data-r="placas">9</span><span class="sim__u">de 610 W</span></dd></div>
+                  <div class="sim__item"><dt class="mono">Potencia</dt><dd><span class="sim__n display num" data-r="kwp">5,49</span><span class="sim__u">kWp</span></dd></div>
+                  <div class="sim__item"><dt class="mono">Área útil</dt><dd><span class="sim__n display num" data-r="area">26</span><span class="sim__u">m²</span></dd></div>
+                  <div class="sim__item"><dt class="mono">Generación</dt><dd><span class="sim__n display num" data-r="geracao">648</span><span class="sim__u">kWh/mes</span></dd></div>
+                  <div class="sim__item sim__item--verde"><dt class="mono">Ahorro</dt><dd><span class="sim__u sim__u--pre">S/</span><span class="sim__n display num" data-r="ecoMes">427</span><span class="sim__u">/mes</span></dd></div>
+                </dl>
+                <p class="sim__nota mono">Plano ilustrativo · módulo de 2,38 × 1,13 m · orientación óptima Norte</p>
+              </div>
+
+              <div class="sim__finanzas-col">
+              <div class="sim__conta">
+                <p class="sim__rot mono"><b>A</b> Tu recibo de luz</p>
+                <div class="sim__conta-corpo">
+                  <div class="sim__barras">
+                    <div class="sim__barra sim__barra--hoje">
+                      <div class="sim__barra-topo"><span class="sim__barra-rot">Hoy</span><span class="sim__barra-v"><span class="sim__u sim__u--pre">S/</span><span class="sim__n display num" data-r="contaHoje">480</span></span></div>
+                      <div class="sim__barra-trilho"><i class="sim__seg-hoje"></i></div>
+                    </div>
+                    <div class="sim__barra sim__barra--depois">
+                      <div class="sim__barra-topo"><span class="sim__barra-rot">Con el sol en tu techo</span><span class="sim__barra-v"><span class="sim__u sim__u--pre">S/</span><span class="sim__n display num" data-r="contaDepois">53</span></span></div>
+                      <div class="sim__barra-trilho"><i class="sim__seg-min"></i><i class="sim__seg-fio"></i></div>
+                      <p class="sim__barra-legenda mono">
+                        <span><i class="sim__leg sim__leg--min"></i>Cargo fijo <span class="sim__t-min">S/ 26</span></span>
+                        <span><i class="sim__leg sim__leg--fio"></i>Alumbrado / peaje <span class="sim__t-fio">S/ 27</span></span>
+                      </p>
+                    </div>
+                  </div>
+                  <p class="sim__menos">
+                    <span class="sim__menos-n display num" data-r="pct">89</span>
+                    <span class="sim__menos-u"><b class="display">%</b><span>menos,<br />cada mes</span></span>
+                  </p>
+                </div>
+              </div>
+
+              <div class="sim__dinheiro">
+                <p class="sim__rot mono"><b>B</b> En 25 años, se queda contigo</p>
+                <div class="sim__dinheiro-topo">
+                  <p class="sim__grande-v"><span class="sim__u sim__u--pre">S/</span><span class="sim__n display num" data-r="liquido">264</span><span class="sim__u" data-u="liquido">mil</span></p>
+                  <p class="sim__fecha"><span class="num sim__fecha-eco">S/ 281 mil</span> de ahorro acumulado, menos <span class="num sim__fecha-inv">S/ 17.000</span> del sistema.</p>
+                </div>
+
+                <div class="sim__curva-caixa">
+                  <div class="sim__curva-clip">
+                    <svg class="sim__curva" viewBox="0 0 800 240" preserveAspectRatio="none" aria-hidden="true"></svg>
+                    <div class="sim__curva-rotulos" aria-hidden="true"></div>
+                  </div>
+                  <div class="sim__curva-eixo mono" aria-hidden="true"></div>
+                  <span class="sim__cursor" aria-hidden="true"><i class="mono">Año 0</i></span>
+                </div>
+
+                <dl class="sim__stats">
+                  <div class="sim__item"><dt class="mono">Ahorro 1.er año</dt><dd><span class="sim__u sim__u--pre">S/</span><span class="sim__n display num" data-r="ecoAno">5.124</span></dd></div>
+                  <div class="sim__item"><dt class="mono">Inversión estimada</dt><dd><span class="sim__u sim__u--pre">S/</span><span class="sim__n display num" data-r="invest">17.000</span></dd></div>
+                  <div class="sim__item sim__item--sol"><dt class="mono">Retorno</dt><dd><span class="sim__n display num" data-r="retorno">3,2</span><span class="sim__u">años</span></dd></div>
+                  <div class="sim__item"><dt class="mono">CO₂ evitado (25 a.)</dt><dd><span class="sim__n display num" data-r="co2">46,6</span><span class="sim__u">t</span></dd></div>
+                </dl>
+                <p class="sim__premissas">
+                  Parámetros referenciales Perú: tarifa BT5B media S/ 0,78/kWh con IGV, ajuste tarifario 6% anual y pérdida lineal de paneles 0,4%/año. El cargo fijo mínimo del suministro se mantiene.
+                </p>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 04 · CÓMO FUNCIONA (Ciclo de 24 horas) ================= -->
+      <section class="sec sec--clara dia" id="dia" aria-labelledby="dia-titulo">
+        <div class="wrap grade dia__intro">
+          <div class="dia__intro-esq">
+            <p class="rotulo"><b>04</b> Cómo funciona</p>
+            <h2 class="display t-2 dia__titulo" id="dia-titulo" data-split>Lo que sobra de día paga tu noche.</h2>
+          </div>
+          <div class="dia__intro-dir">
+            <p class="lead" data-reveal>Los paneles generan electricidad limpia durante todas las horas de luz. Tu casa consume primero la energía solar directa y, con un sistema híbrido o medición neta, el excedente cubre los consumos de noche o días nublados.</p>
+            <dl class="dia__regras" data-reveal data-reveal-grupo>
+              <div><dt class="mono">Autoconsumo</dt><dd>Aprovechas tu energía solar al instante para terma, aire, refrigeración o bombas de agua.</dd></div>
+              <div><dt class="mono">Almacenamiento</dt><dd><b>Baterías LFP o red eléctrica</b>: la energía generada al mediodía respalda el consumo nocturno.</dd></div>
+              <div><dt class="mono">Cero cortes</dt><dd>Conmutación automática imperceptible ante fallos o caídas de tensión en la red pública.</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="dia__palco">
+          <div class="dia__cena">
+            <div class="dia__ceu" aria-hidden="true">
+              <svg class="dia__estrelas" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMid slice"></svg>
+              <div class="dia__sol"><i class="dia__sol-halo"></i><i class="dia__sol-disco"></i></div>
+              <svg class="dia__paisagem" viewBox="0 0 1440 150" preserveAspectRatio="xMidYMax slice">
+                <defs>
+                  <linearGradient id="dia-g-placa" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#10203a" /><stop offset="1" stop-color="#224478" /></linearGradient>
+                  <linearGradient id="dia-g-reflexo" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0" /><stop offset="0.5" stop-color="#fff" stop-opacity="0.85" /><stop offset="1" stop-color="#fff" stop-opacity="0" /></linearGradient>
+                  <filter id="dia-f-luz" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" /></filter>
+                </defs>
+                <path class="dia__colina-longe" d="M0 112L95 72L185 95L290 54L410 92L530 62L650 96L790 66L915 88L1065 56L1200 90L1320 68L1440 88V150H0Z" />
+                <path class="dia__colina" d="M0 120L140 94L270 112L420 88L580 114L740 98L900 116L1080 94L1260 110L1440 96V150H0Z" />
+                <path class="dia__fio" d="M778 58Q890 72 1000 38M1034 36Q1250 60 1460 30" />
+                <path class="dia__energia" d="M778 58Q890 72 1000 38L1034 36Q1250 60 1460 30" />
+                <g class="dia__silhueta">
+                  <rect x="1007" y="28" width="6" height="106" /><rect x="984" y="34" width="52" height="4" rx="1" />
+                  <rect x="988" y="29" width="4" height="6" /><rect x="1028" y="29" width="4" height="6" /><rect x="1015" y="52" width="13" height="19" rx="2" />
+                </g>
+                <g class="dia__silhueta">
+                  <rect x="418" y="102" width="3" height="32" /><path d="M419 66Q431 84 426 105H412Q407 84 419 66Z" />
+                  <rect x="444" y="112" width="2.5" height="22" /><path d="M445 86Q453 98 450 113H440Q437 98 445 86Z" />
+                </g>
+                <g class="dia__silhueta">
+                  <rect x="480" y="112" width="76" height="22" /><rect x="472" y="108" width="88" height="4" rx="1" />
+                  <rect x="556" y="96" width="218" height="38" /><rect x="546" y="92" width="236" height="5" rx="1" />
+                  <path d="M565 92L768 92L752 68L581 68Z" /><rect x="775" y="56" width="3" height="38" />
+                </g>
+                <path class="dia__placas" d="M568 90L765 90L749 70L583 70Z" fill="url(#dia-g-placa)" />
+                <path class="dia__placas-brilho" d="M568 90L765 90L749 70L583 70Z" fill="url(#dia-g-reflexo)" />
+                <path class="dia__placas-grade" d="M568 90L765 90L749 70L583 70ZM601 90L612 70M634 90L640 70M667 90L667 70M700 90L694 70M733 90L722 70M575 80L757 80" />
+                <g class="dia__janelas-luz" filter="url(#dia-f-luz)"><rect x="592" y="100" width="90" height="30" /><rect x="719" y="101" width="38" height="23" /><rect x="684" y="104" width="30" height="30" /></g>
+                <g class="dia__janelas"><rect x="598" y="104" width="78" height="22" rx="1" /><rect x="724" y="105" width="28" height="15" rx="1" /><rect x="688" y="107" width="22" height="27" rx="1" /></g>
+                <path class="dia__caixilhos" d="M624 104V126M650 104V126M738 105V120" />
+                <path class="dia__chao" d="M0 134Q300 128 620 134T1440 132V150H0Z" />
+                <text class="dia__rotulo-ceu" x="665" y="54" text-anchor="middle">TU CASA · 8,54 kWp</text>
+                <text class="dia__rotulo-ceu" x="1046" y="22">RED ELÉCTRICA</text>
+              </svg>
+            </div>
+
+            <div class="wrap grade dia__painel">
+              <div class="dia__relogio">
+                <p class="dia__relogio-rotulo mono">Un día despejado en la costa</p>
+                <p class="dia__hora display num" aria-hidden="true" data-dia="hora">12:00</p>
+                <p class="dia__agora" aria-hidden="true">
+                  <span class="dia__agora-ger"><i></i><b data-dia="ger">7,4</b> kW generando</span>
+                  <span class="dia__agora-con"><i></i><b data-dia="con">1,2</b> kW en casa</span>
+                </p>
+              </div>
+
+              <figure class="dia__grafico">
+                <ul class="dia__legenda mono" aria-hidden="true">
+                  <li class="dia__leg-ger">Generación solar</li>
+                  <li class="dia__leg-con">Consumo del hogar</li>
+                  <li class="dia__leg-cre">Excedente acumulado</li>
+                  <li class="dia__leg-noi">Noche · respaldo</li>
+                </ul>
+                <div class="dia__plot"><svg class="dia__svg" aria-hidden="true"></svg><div class="dia__marcos"></div></div>
+              </figure>
+
+              <aside class="dia__lado" aria-label="Medidor bidireccional y saldo">
+                <div class="dia__medidor">
+                  <div class="dia__medidor-cab"><span class="mono">Medidor inteligente</span><span class="dia__sentido mono" data-dia="sentido">Casa → Red</span></div>
+                  <div class="dia__lcd">
+                    <p class="dia__reg dia__reg--inj"><span class="dia__reg-cod mono">103</span><span class="dia__reg-nome mono">Excedente solar</span><span class="dia__reg-num num"><i>8888,8</i><b data-dia="inj">0042,9</b></span><span class="dia__reg-un">kWh</span></p>
+                    <p class="dia__reg dia__reg--con"><span class="dia__reg-cod mono">03</span><span class="dia__reg-nome mono">Tomada de red</span><span class="dia__reg-num num"><i>8888,8</i><b data-dia="imp">0019,6</b></span><span class="dia__reg-un">kWh</span></p>
+                  </div>
+                  <div class="dia__medidor-pe">
+                    <svg class="dia__disco" viewBox="-30 -30 60 60" aria-hidden="true"><circle class="dia__disco-aro" r="27" /><g class="dia__disco-giro"><circle class="dia__disco-face" r="22" /><path class="dia__disco-marcas" d="M0-22v5M0 22v-5M-22 0h5M22 0h-5M15.6-15.6l-3.5 3.5M-15.6 15.6l3.5-3.5M15.6 15.6l-3.5-3.5M-15.6-15.6l3.5 3.5" /><path class="dia__disco-ponto" d="M-3-22h6v9h-6z" /></g><circle class="dia__disco-eixo" r="2.2" /></svg>
+                    <p class="dia__fluxo"><b class="num" data-dia="fluxo">6,2 kW</b> <span data-dia="fluxo-txt">disponibles</span></p>
+                  </div>
+                </div>
+
+                <div class="dia__banco">
+                  <p class="dia__banco-cab"><span class="mono">Reserva energética</span><b class="num"><span data-dia="banco">35,3</span><small> kWh</small></b></p>
+                  <div class="dia__banco-barra" aria-hidden="true"><i class="dia__banco-cheio"></i><i class="dia__banco-inicio"></i></div>
+                  <p class="dia__banco-pe mono"><span>Inicio: 12,0 kWh</span><span>Balance diario</span></p>
+                </div>
+
+                <dl class="dia__hoje">
+                  <div class="dia__hoje-cab"><dt class="mono">Acumulado hoy</dt></div>
+                  <div><dt>Generado por paneles</dt><dd class="num"><b data-dia="hoje-ger">51,8</b> kWh</dd></div>
+                  <div><dt>Consumido en casa</dt><dd class="num"><b data-dia="hoje-con">29,4</b> kWh</dd></div>
+                  <div><dt>Directo del sol</dt><dd class="num"><b data-dia="hoje-dir">14,2</b> kWh</dd></div>
+                </dl>
+              </aside>
+            </div>
+          </div>
+
+          <ol class="dia__momentos wrap grade">
+            <li class="dia__momento dia__momento--zero" data-h="0"><p class="dia__momento-h mono"><b class="un">00h</b> Madrugada</p><h3 class="dia__momento-t display">Medianoche. La casa descansa.</h3><p class="dia__momento-txt">Refrigeradora y equipos en espera consumen 0,6 kW cubiertos con la energía acumulada del día.</p></li>
+            <li class="dia__momento" data-h="6"><p class="dia__momento-h mono"><b class="un">06h</b> Amanecer</p><h3 class="dia__momento-t display">Despunta el sol. La casa despierta.</h3><p class="dia__momento-txt">Terma, café y cocina arrancan mientras los paneles captan los primeros rayos del alba.</p></li>
+            <li class="dia__momento" data-h="12"><p class="dia__momento-h mono"><b class="un">12h</b> Mediodía solar</p><h3 class="dia__momento-t display">Sobra energía. Todo se aprovecha.</h3><p class="dia__momento-txt">Tus módulos entregan más de 7 kW y la casa usa 1,2 kW. El excedente carga reserva o descuenta recibo.</p></li>
+            <li class="dia__momento" data-h="18"><p class="dia__momento-h mono"><b class="un">18h</b> Atardecer</p><h3 class="dia__momento-t display">Baja el sol. Sigue el suministro.</h3><p class="dia__momento-txt">Al caer la tarde, el sistema cambia sin cortes perceptibles ni parpadeos en tus electrodomésticos.</p></li>
+            <li class="dia__momento" data-h="22"><p class="dia__momento-h mono"><b class="un">22h</b> Noche</p><h3 class="dia__momento-t display">Iluminación y cena con respaldo solar.</h3><p class="dia__momento-txt">La energía almacenada durante el día mantiene el hogar operando a costo mínimo.</p></li>
+            <li class="dia__momento dia__momento--fim" data-h="24"><p class="dia__momento-h mono"><b class="un">24h</b> Cierre</p><h3 class="dia__momento-t display">Saldo neto positivo: <span class="sol">+22,4 kWh</span>.</h3><p class="dia__momento-txt">Cada jornada despejada genera un superávit que compensa los días de neblina costera.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ================= 05 · EL EQUIPO (Vista explosionada 3D de 7 capas) ================= -->
+      <section class="sec placa" id="placa" aria-labelledby="placa-titulo">
+        <div class="placa__palco">
+          <div class="placa__fundo" aria-hidden="true"><i class="placa__sol"></i></div>
+          <header class="wrap placa__cabeca">
+            <p class="rotulo"><b>05</b> El equipo</p>
+            <h2 class="display t-2 placa__titulo" id="placa-titulo" data-split>Siete capas entre el sol y tu enchufe.</h2>
+            <p class="lead placa__lead">Un módulo de 610 W trabaja 30 años bajo radiación andina, brisa marina y lluvia. <span class="placa__so-rolando">Haz scroll para desmontarlo capa por capa.</span></p>
+          </header>
+
+          <div class="placa__cena" aria-hidden="true">
+            <div class="placa__inclina">
+              <div class="placa__gira">
+                <div class="placa__chao"></div>
+                <div class="placa__camada placa__camada--vidro placa__lam" data-i="0"><i class="placa__reflexo"></i><i class="placa__ancora"></i></div>
+                <div class="placa__camada placa__camada--eva placa__lam" data-i="1"><i class="placa__ancora"></i></div>
+                <div class="placa__camada placa__camada--celulas placa__lam" data-i="2">
+                  <svg class="placa__svg" viewBox="0 0 2384 1134" preserveAspectRatio="none" focusable="false">
+                    <defs>
+                      <linearGradient id="placa-cel-cor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#224075" /><stop offset=".46" stop-color="#10203a" /><stop offset="1" stop-color="#1a345f" /></linearGradient>
+                      <pattern id="placa-meia" width="93.5" height="184.5" patternUnits="userSpaceOnUse"><rect width="91" height="182" fill="url(#placa-cel-cor)" /><path d="M0 14h91M0 28h91M0 42h91M0 56h91M0 70h91M0 84h91M0 98h91M0 112h91M0 126h91M0 140h91M0 154h91M0 168h91" stroke="#a9b8de" stroke-opacity=".3" stroke-width="1.6" /></pattern>
+                      <pattern id="placa-meia-luz" width="93.5" height="184.5" patternUnits="userSpaceOnUse"><rect width="91" height="182" fill="#f5a623" fill-opacity=".22" /><path d="M0 14h91M0 28h91M0 42h91M0 56h91M0 70h91M0 84h91M0 98h91M0 112h91M0 126h91M0 140h91M0 154h91M0 168h91" stroke="#ffe4a3" stroke-width="2.4" /></pattern>
+                      <radialGradient id="placa-luz-grad"><stop offset=".5" stop-color="#fff" /><stop offset="1" stop-color="#fff" stop-opacity="0" /></radialGradient>
+                      <mask id="placa-luz-mascara" maskUnits="userSpaceOnUse" x="0" y="0" width="2384" height="1134"><circle class="placa__luz-raio" cx="1192" cy="567" r="0" fill="url(#placa-luz-grad)" /></mask>
+                    </defs>
+                    <svg x="60.5" y="14.75" width="1119.5" height="1104.5" viewBox="0 0 1119.5 1104.5" overflow="visible"><rect width="1119.5" height="1104.5" fill="url(#placa-meia)" /></svg>
+                    <svg x="1204" y="14.75" width="1119.5" height="1104.5" viewBox="0 0 1119.5 1104.5" overflow="visible"><rect width="1119.5" height="1104.5" fill="url(#placa-meia)" /></svg>
+                    <g class="placa__acesas" mask="url(#placa-luz-mascara)">
+                      <svg x="60.5" y="14.75" width="1119.5" height="1104.5" viewBox="0 0 1119.5 1104.5" overflow="visible"><rect width="1119.5" height="1104.5" fill="url(#placa-meia-luz)" /></svg>
+                      <svg x="1204" y="14.75" width="1119.5" height="1104.5" viewBox="0 0 1119.5 1104.5" overflow="visible"><rect width="1119.5" height="1104.5" fill="url(#placa-meia-luz)" /></svg>
+                    </g>
+                    <g class="placa__fitas"><rect x="30" y="14.75" width="10" height="1104.5" /><rect x="2344" y="14.75" width="10" height="1104.5" /><rect x="1187" y="14.75" width="10" height="1104.5" /></g>
+                  </svg>
+                  <i class="placa__brilho"></i><i class="placa__ancora"></i>
+                </div>
+                <div class="placa__camada placa__camada--eva placa__camada--eva2 placa__lam" data-i="3"><i class="placa__ancora"></i></div>
+                <div class="placa__camada placa__camada--fundo placa__lam" data-i="4">
+                  <svg class="placa__svg" viewBox="0 0 2384 1134" preserveAspectRatio="none" focusable="false">
+                    <defs>
+                      <pattern id="placa-janela-a" width="93.5" height="184.5" patternUnits="userSpaceOnUse" x="60.5" y="14.75"><rect width="91" height="182" fill="#000" fill-opacity=".72" /></pattern>
+                      <pattern id="placa-janela-b" width="93.5" height="184.5" patternUnits="userSpaceOnUse" x="1204" y="14.75"><rect width="91" height="182" fill="#000" fill-opacity=".72" /></pattern>
+                      <mask id="placa-grade-branca" maskUnits="userSpaceOnUse" x="0" y="0" width="2384" height="1134"><rect width="2384" height="1134" fill="#fff" /><rect x="60.5" y="14.75" width="1119.5" height="1104.5" fill="url(#placa-janela-a)" /><rect x="1204" y="14.75" width="1119.5" height="1104.5" fill="url(#placa-janela-b)" /></mask>
+                    </defs>
+                    <rect width="2384" height="1134" fill="#f1f4f1" mask="url(#placa-grade-branca)" />
+                  </svg>
+                  <i class="placa__ancora"></i>
+                </div>
+                <div class="placa__camada placa__camada--moldura" data-i="5">
+                  <i class="placa__aro placa__aro--1"></i><i class="placa__aro placa__aro--2"></i><i class="placa__aro placa__aro--3"></i><i class="placa__aro placa__aro--4"></i><i class="placa__aro placa__aro--topo"></i>
+                  <svg class="placa__cotas" viewBox="0 0 2384 1134" preserveAspectRatio="none" overflow="visible" focusable="false">
+                    <g class="placa__cota"><path d="M0 1250V1300M2384 1250V1300M0 1275H2384" /><text x="1192" y="1360" text-anchor="middle">2.384 mm</text></g>
+                    <g class="placa__cota"><path d="M-116 0H-166M-116 1134H-166M-141 0V1134" /><text x="-196" y="567" text-anchor="middle" transform="rotate(90 -196 567)">1.134 mm</text></g>
+                  </svg>
+                  <i class="placa__ancora"></i>
+                </div>
+                <div class="placa__camada placa__camada--caixa" data-i="6">
+                  <svg class="placa__svg placa__svg--caixa" viewBox="0 0 2384 1134" preserveAspectRatio="none" overflow="visible" focusable="false">
+                    <rect class="placa__fantasma" x="1" y="1" width="2382" height="1132" />
+                    <g class="placa__fiacao">
+                      <g class="placa__cabos"><path d="M1192 122C1192 -10 1050 -70 880 -130S600 -240 500 -250" /><path d="M1192 1012C1192 1144 1334 1204 1504 1264S1784 1374 1884 1384" /></g>
+                      <g class="placa__cabos-luz"><path d="M1192 122C1192 -10 1050 -70 880 -130S600 -240 500 -250" pathLength="1" /><path d="M1192 1012C1192 1144 1334 1204 1504 1264S1784 1374 1884 1384" pathLength="1" /></g>
+                      <g class="placa__conectores"><rect x="400" y="-286" width="120" height="72" rx="12" transform="rotate(-14 460 -250)" /><rect x="1864" y="1348" width="120" height="72" rx="12" transform="rotate(-14 1924 1384)" /></g>
+                    </g>
+                    <g class="placa__caixas"><rect x="1102" y="122" width="180" height="210" rx="16" /><rect x="1102" y="462" width="180" height="210" rx="16" /><rect x="1102" y="802" width="180" height="210" rx="16" /></g>
+                    <g class="placa__caixas-tampa"><rect x="1126" y="146" width="132" height="162" rx="8" /><rect x="1126" y="486" width="132" height="162" rx="8" /><rect x="1126" y="826" width="132" height="162" rx="8" /></g>
+                  </svg>
+                  <i class="placa__ancora"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="placa__raio" aria-hidden="true"><i class="placa__raio-feixe"></i><i class="placa__raio-fio"></i></div>
+          <i class="placa__clarao" aria-hidden="true"></i>
+          <i class="placa__clarao" aria-hidden="true"></i>
+          <svg class="placa__guias" aria-hidden="true" focusable="false"></svg>
+
+          <ol class="placa__rotulos">
+            <li class="placa__rotulo"><span class="placa__rotulo-n mono">01</span><h3 class="placa__rotulo-nome">Vidrio templado</h3><p class="placa__rotulo-spec">3,2 mm antirreflejo · resiste impacto de granizo andino</p></li>
+            <li class="placa__rotulo"><span class="placa__rotulo-n mono">02</span><h3 class="placa__rotulo-nome">Encapsulante EVA</h3><p class="placa__rotulo-spec">Lámina transparente que sella frente a humedad costera</p></li>
+            <li class="placa__rotulo"><span class="placa__rotulo-n mono">03</span><h3 class="placa__rotulo-nome">Células N-type TOPCon</h3><p class="placa__rotulo-spec">144 semicélulas · 16 busbars recogen corriente sin pérdidas</p></li>
+            <li class="placa__rotulo"><span class="placa__rotulo-n mono">04</span><h3 class="placa__rotulo-nome">EVA posterior</h3><p class="placa__rotulo-spec">Cierra el laminado al vacío a 145 °C</p></li>
+            <li class="placa__rotulo"><span class="placa__rotulo-n mono">05</span><h3 class="placa__rotulo-nome">Backsheet bifacial</h3><p class="placa__rotulo-spec">Capta radiación reflejada en la cara trasera</p></li>
+            <li class="placa__rotulo"><span class="placa__rotulo-n mono">06</span><h3 class="placa__rotulo-nome">Marco de aluminio</h3><p class="placa__rotulo-spec">Anodizado 35 mm · soporta 5.400 Pa de carga</p></li>
+            <li class="placa__rotulo"><span class="placa__rotulo-n mono">07</span><h3 class="placa__rotulo-nome">Caja de conexiones</h3><p class="placa__rotulo-spec">IP68 · 3 diodos bypass frente a sombras parciales</p></li>
+          </ol>
+
+          <div class="placa__leitura" aria-hidden="true">
+            <p class="placa__leitura-topo mono"><span>Capa</span> <b class="placa__leitura-n num">01</b><span>/07</span></p>
+            <p class="placa__leitura-nome">Vidrio templado</p>
+            <p class="placa__leitura-caminho">La luz atraviesa el vidrio y el EVA, genera corriente y sale por la caja de conexiones.</p>
+            <div class="placa__medidor"><i></i></div>
+            <p class="placa__leitura-pe mono"><span>Vista explosionada</span> <b class="placa__pct num">0%</b></p>
+          </div>
+
+          <div class="placa__fecho" aria-hidden="true">
+            <p class="placa__fecho-kicker mono">Módulo ensamblado · 7 capas</p>
+            <p class="placa__fecho-valor num">610<small>W</small></p>
+            <p class="placa__fecho-txt">Bajo sol pleno, cada panel entrega hasta 610&nbsp;W y garantiza al menos un 87,4% en el año&nbsp;30.</p>
+          </div>
+        </div>
+
+        <div class="wrap placa__fichas">
+          <header class="grade placa__fichas-cabeca">
+            <p class="mono placa__fichas-rotulo" data-reveal>Fichas técnicas</p>
+            <h3 class="display t-3 placa__fichas-titulo" data-split>Lo que sube a tu techo, pieza por pieza.</h3>
+            <p class="placa__fichas-lead" data-reveal data-reveal-delay=".1">Módulo, inversor y estructura especificados por ingeniería de Solsticio con garantía escrita.</p>
+          </header>
+
+          <div class="placa__fichas-grade">
+            <article class="placa__ficha">
+              <p class="placa__ficha-n mono"><b>01</b> Panel solar</p>
+              <h4 class="placa__ficha-valor"><span class="num" data-contar="610">610</span><small>W</small></h4>
+              <p class="placa__ficha-sub">Monocristalino N-type TOPCon, bifacial Tier-1.</p>
+              <figure class="placa__ficha-viz placa__curva">
+                <svg viewBox="0 0 320 132" focusable="false" aria-hidden="true">
+                  <defs><linearGradient id="placa-curva-grad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc24d" stop-opacity=".26" /><stop offset="1" stop-color="#ffc24d" stop-opacity="0" /></linearGradient></defs>
+                  <g class="placa__curva-eixos"></g><path class="placa__curva-area" d="" /><path class="placa__curva-linha" d="" pathLength="1" /><circle class="placa__curva-fim" r="3.5" cx="-10" cy="-10" />
+                </svg>
+                <figcaption class="mono">Garantía lineal · <b>87,4%</b> de potencia en el año 30</figcaption>
+              </figure>
+              <dl class="placa__ficha-dados">
+                <div><dt>Eficiencia</dt><dd class="num">22,6%</dd></div>
+                <div><dt>Células</dt><dd>144 semicélulas</dd></div>
+                <div><dt>Dimensiones</dt><dd class="num">2,38 × 1,13 m · 2,7 m²</dd></div>
+                <div><dt>Garantía de producto</dt><dd class="num">15 años</dd></div>
+              </dl>
+            </article>
+
+            <article class="placa__ficha">
+              <p class="placa__ficha-n mono"><b>02</b> Inversor</p>
+              <h4 class="placa__ficha-valor"><span class="num" data-contar="98.4" data-casas="1">98,4</span><small>%</small></h4>
+              <p class="placa__ficha-sub">Transforma la corriente solar en energía para tus enchufes.</p>
+              <figure class="placa__ficha-viz placa__regua">
+                <div class="placa__regua-ticks" aria-hidden="true"></div>
+                <figcaption class="mono">De cada <b>100&nbsp;W</b> captados, <b>98,4&nbsp;W</b> alimentan tu casa</figcaption>
+              </figure>
+              <dl class="placa__ficha-dados">
+                <div><dt>Monitoreo</dt><dd>Wi-Fi en app Solsticio</dd></div>
+                <div><dt>Protección</dt><dd>IP66 lluvia y polvo</dd></div>
+                <div><dt>Seguridad</dt><dd>Corte automático anti-isla</dd></div>
+                <div><dt>Garantía</dt><dd class="num">10 años</dd></div>
+              </dl>
+            </article>
+
+            <article class="placa__ficha">
+              <p class="placa__ficha-n mono"><b>03</b> Estructura</p>
+              <h4 class="placa__ficha-valor"><span class="num">4</span><small>tipos de techo</small></h4>
+              <p class="placa__ficha-sub">Aluminio anodizado y acero inoxidable: cero corrosión en 30 años.</p>
+              <figure class="placa__ficha-viz placa__telhados">
+                <div class="placa__telhados-botoes" role="group">
+                  <button type="button" class="placa__telhado-btn mono" data-telhado="0" aria-pressed="true">Teja</button>
+                  <button type="button" class="placa__telhado-btn mono" data-telhado="1" aria-pressed="false">Aluzinc</button>
+                  <button type="button" class="placa__telhado-btn mono" data-telhado="2" aria-pressed="false">Azotea</button>
+                  <button type="button" class="placa__telhado-btn mono" data-telhado="3" aria-pressed="false">Suelo</button>
+                </div>
+                <div class="placa__telhados-palco" aria-hidden="true">
+                  <svg class="placa__corte is-ativo" viewBox="0 0 320 96"><path class="placa__corte-placa" d="M30 16H290" /><path class="placa__corte-moldura" d="M30 16V21H290V16M24 14H36M284 14H296" /><path class="placa__corte-trilho" d="M40 26H280M40 31H280" /><path class="placa__corte-peca" d="M100 31V38C100 43 103 45 108 45H118C123 45 126 48 126 53V74M222 31V38C222 43 219 45 214 45H204C199 45 196 48 196 53V74" /><path class="placa__corte-telhado" d="M8 58C18 50 28 50 38 58S58 66 68 58 88 50 98 58 118 66 128 58 148 50 158 58 178 66 188 58 208 50 218 58 238 66 248 58 268 50 278 58 298 66 312 56" /><path class="placa__corte-base" d="M8 74H312M8 84H312" /></svg>
+                  <svg class="placa__corte" viewBox="0 0 320 96"><path class="placa__corte-placa" d="M30 22H290" /><path class="placa__corte-moldura" d="M30 22V27H290V22M24 20H36M284 20H296" /><path class="placa__corte-trilho" d="M58 32H98M58 37H98M222 32H262M222 37H262" /><path class="placa__corte-peca" d="M70 37V48M86 37V48M234 37V48M250 37V48" /><path class="placa__corte-telhado" d="M8 68H38L50 48H106L118 68H202L214 48H270L282 68H312" /><path class="placa__corte-base" d="M8 84H312" /></svg>
+                  <svg class="placa__corte" viewBox="0 0 320 96"><path class="placa__corte-placa" d="M46 58L274 22" /><path class="placa__corte-moldura" d="M46 58L47 63L275 27L274 22" /><path class="placa__corte-peca" d="M72 60V70M252 30V70M62 70H262M72 70L252 34" /><path class="placa__corte-telhado" d="M8 70H312" /><path class="placa__corte-base" d="M8 84H312M72 70V78M252 70V78" /></svg>
+                  <svg class="placa__corte" viewBox="0 0 320 96"><path class="placa__corte-placa" d="M40 44L282 12" /><path class="placa__corte-moldura" d="M40 44L41 49L283 17L282 12" /><path class="placa__corte-peca" d="M92 42V68M232 22V68M92 64L232 30" /><path class="placa__corte-telhado" d="M8 68H312" /><path class="placa__corte-base" d="M92 68V92M232 68V92" /></svg>
+                </div>
+                <figcaption class="placa__telhados-legenda" aria-live="polite">Gancho de acero inoxidable fijado a la vigueta bajo la teja: cero filtraciones.</figcaption>
+              </figure>
+              <dl class="placa__ficha-dados">
+                <div><dt>Superficies</dt><dd>Teja, aluzinc, azotea y suelo</dd></div>
+                <div><dt>Cálculo estructural</dt><dd>Norma RNE E.020 Perú</dd></div>
+                <div><dt>Garantía de montaje</dt><dd class="num">5 años</dd></div>
+              </dl>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 06 · INSTALACIÓN (Dron + Línea temporal D+30) ================= -->
+      <section class="sec sec--clara obra" id="obra" aria-labelledby="obra-titulo">
+        <header class="wrap grade obra__cabeca">
+          <div class="obra__titulos">
+            <p class="rotulo"><b>06</b> Instalación</p>
+            <h2 class="display t-2 obra__titulo" id="obra-titulo" data-split>De la visita al primer kWh en 15 días.</h2>
+          </div>
+          <p class="lead obra__lead" data-reveal>Nos encargamos de todo en Lima y provincias: levantamiento con dron, ingeniería certificada CNE, montaje con equipo propio y puesta en marcha.</p>
+        </header>
+
+        <div class="obra__palco">
+          <div class="wrap grade obra__grade">
+            <figure class="obra__drone">
+              <div class="obra__quadro">
+                <div class="obra__mapa">
+                  <img class="obra__foto" src="./img/tejado-vacio.jpg" alt="Vista aérea por dron de casa en La Molina antes de la instalación" loading="lazy" />
+                  <svg class="obra__projeto" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                    <defs><linearGradient id="obra-reflexo" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0" /><stop offset=".5" stop-color="#fff" stop-opacity=".75" /><stop offset="1" stop-color="#fff" stop-opacity="0" /></linearGradient></defs>
+                    <path class="obra__contorno" d="M29.2 24.8H70.8V78.2H29.2Z" pathLength="1" />
+                    <path class="obra__cumeeira" d="M29.2 24.8L43.2 49H56.8L70.8 24.8M43.2 49L29.2 78.2M56.8 49L70.8 78.2" pathLength="1" />
+                    <g class="obra__previstas"></g><g class="obra__paneles-reales"></g>
+                    <g class="obra__brilho"><rect class="obra__aceso" x="29" y="24" width="42" height="55" fill="#ffc24d" opacity="0.18" /><rect class="obra__varre" x="-40" y="24" width="24" height="55" fill="url(#obra-reflexo)" /></g>
+                  </svg>
+                  <p class="obra__marca mono" style="--x: 34%; --y: 52%" aria-hidden="true"><i class="obra__marca-ponto"></i><span class="obra__marca-txt">Inclinación 18°</span></p>
+                  <p class="obra__marca obra__marca--b mono" style="--x: 68%; --y: 74%" aria-hidden="true"><i class="obra__marca-ponto"></i><span class="obra__marca-txt">Sombra anual 1,2%</span></p>
+                </div>
+
+                <div class="obra__hud" aria-hidden="true">
+                  <i class="obra__veu"></i><i class="obra__varredura"></i>
+                  <i class="obra__canto obra__canto--1"></i><i class="obra__canto obra__canto--2"></i><i class="obra__canto obra__canto--3"></i><i class="obra__canto obra__canto--4"></i>
+                  <svg class="obra__mira" viewBox="0 0 120 120"><circle cx="60" cy="60" r="34" /><path d="M60 14V34M60 86V106M14 60H34M86 60H106M56 60H64M60 56V64" /><path class="obra__mira-arco" d="M30 38A38 38 0 0 1 38 30M90 82A38 38 0 0 1 82 90" /></svg>
+                  <p class="obra__tag mono"><i class="obra__rec"></i>Inspección con dron · Lima</p>
+                  <div class="obra__topo-dir mono"><p class="obra__alt">ALT <b class="num obra__alt-n">45</b> m</p><p class="obra__coord">12°04'38"S · 76°57'12"W</p></div>
+                  <div class="obra__leitura">
+                    <p class="obra__contador"><b class="obra__n">0</b><span class="obra__contador-lado mono"><span>/18 paneles</span><span class="obra__kwp"><b class="obra__kwp-n">0,0</b> kWp</span></span></p>
+                    <p class="obra__kwh mono"><i class="obra__kwh-ponto"></i><b class="obra__kwh-n">0,00</b> kWh generados</p>
+                  </div>
+                  <div class="obra__base-dir mono">
+                    <p class="obra__status"><i class="obra__status-ponto"></i><span class="obra__status-txt">Escaneo 3D del techo</span></p>
+                    <div class="obra__escala"><i class="obra__escala-linha"></i><span class="obra__escala-0">0</span><span class="obra__escala-fim">4 m</span></div>
+                  </div>
+                </div>
+              </div>
+            </figure>
+
+            <div class="obra__tempo">
+              <p class="obra__tempo-rotulo mono">Cronograma · Solsticio Perú</p>
+              <p class="obra__dia" aria-hidden="true"><span class="obra__dia-d mono">D+</span><span class="obra__dia-n">0</span><span class="obra__dia-sub mono">días desde<br />la visita técnica</span></p>
+              <div class="obra__regua" aria-hidden="true">
+                <div class="obra__regua-trilho"><i class="obra__regua-espera"></i><i class="obra__regua-feito"></i><i class="obra__regua-cursor"></i></div>
+                <p class="obra__regua-rotulos mono"><span>Día 0</span><span class="obra__regua-espera-txt">Ingeniería e importación · 10 días</span><span>Día 30</span></p>
+              </div>
+              <ol class="obra__etapas">
+                <li class="obra__etapa" data-dia="0"><span class="obra__etapa-dia mono">D+0</span><div class="obra__etapa-txt"><h3 class="obra__etapa-nome">Visita técnica con dron</h3><div class="obra__etapa-mais"><div class="obra__etapa-caixa"><p class="obra__etapa-det">Medimos techo, sombras y tablero eléctrico en una mañana sin costo en Lima y principales ciudades.</p></div></div></div></li>
+                <li class="obra__etapa" data-dia="2"><span class="obra__etapa-dia mono">D+2</span><div class="obra__etapa-txt"><h3 class="obra__etapa-nome">Proyecto 3D y cotización</h3><div class="obra__etapa-mais"><div class="obra__etapa-caixa"><p class="obra__etapa-det">Diseño CAD sobre tu techo real, generación estimada y precio cerrado en Soles.</p></div></div></div></li>
+                <li class="obra__etapa" data-dia="4"><span class="obra__etapa-dia mono">D+4</span><div class="obra__etapa-txt"><h3 class="obra__etapa-nome">Acuerdo y financiamiento</h3><div class="obra__etapa-mais"><div class="obra__etapa-caixa"><p class="obra__etapa-det">Al contado o en cuotas mensuales desde banco aliado con aprobación ágil.</p></div></div></div></li>
+                <li class="obra__etapa" data-dia="6"><span class="obra__etapa-dia mono">D+6</span><div class="obra__etapa-txt"><h3 class="obra__etapa-nome">Ingeniería y protocolos</h3><div class="obra__etapa-mais"><div class="obra__etapa-caixa"><p class="obra__etapa-det">Memorias de cálculo bajo Código Nacional de Electricidad y protecciones DC/AC.</p></div></div></div></li>
+                <li class="obra__etapa" data-dia="26"><span class="obra__etapa-dia mono">D+26</span><div class="obra__etapa-txt"><h3 class="obra__etapa-nome">Montaje en 1–2 días</h3><div class="obra__etapa-mais"><div class="obra__etapa-caixa"><p class="obra__etapa-det">Técnicos propios certificados instalan estructura, paneles e inversor sin suciedad.</p></div></div></div></li>
+                <li class="obra__etapa" data-dia="30"><span class="obra__etapa-dia mono">D+30</span><div class="obra__etapa-txt"><h3 class="obra__etapa-nome">Pruebas y encendido</h3><div class="obra__etapa-mais"><div class="obra__etapa-caixa"><p class="obra__etapa-det">Configuramos la app de monitoreo en tu celular y empiezas a ahorrar el mismo día.</p></div></div></div></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <div class="wrap grade obra__equipe">
+          <figure class="obra__equipe-foto">
+            <div class="obra__equipe-moldura"><img src="./img/equipo-instalacion.jpg" alt="Dos técnicos de Solsticio Perú instalando un módulo solar sobre techo de teja" loading="lazy" /></div>
+            <figcaption class="obra__equipe-tag mono"><span class="obra__equipe-tag-ponto" aria-hidden="true"></span>Equipo propio Solsticio · Perú</figcaption>
+          </figure>
+          <div class="obra__equipe-txt">
+            <p class="obra__equipe-rotulo mono" data-reveal>Quién sube a tu techo</p>
+            <h3 class="display t-2 obra__equipe-titulo" data-split>Equipo propio. Cero terceros improvisados.</h3>
+            <p class="obra__equipe-lead" data-reveal>Nuestros ingenieros y técnicos trabajan en planilla directa de Solsticio Perú, con SCTR vigente y certificación en altura.</p>
+            <ul class="obra__selos" data-reveal data-reveal-grupo>
+              <li class="obra__selo"><span class="obra__selo-sigla mono">SCTR</span><div><h4 class="obra__selo-nome">Trabajo seguro en altura</h4><p class="obra__selo-txt">Seguro Complementario de Trabajo de Riesgo, arnés y línea de vida en toda obra.</p></div></li>
+              <li class="obra__selo"><span class="obra__selo-sigla mono">CIP</span><div><h4 class="obra__selo-nome">Ingeniero colegiado</h4><p class="obra__selo-txt">Proyecto eléctrico firmado por ingeniero colegiado del CIP bajo normativa CNE.</p></div></li>
+              <li class="obra__selo"><span class="obra__selo-sigla mono">Póliza</span><div><h4 class="obra__selo-nome">Garantía de estanqueidad</h4><p class="obra__selo-txt">Respaldo integral por 5 años sobre cubierta, fijaciones y cableado.</p></div></li>
+            </ul>
+            <div class="obra__cta" data-reveal>
+              <a class="btn btn--escuro" data-whatsapp="¡Hola! Quiero agendar la visita técnica gratuita con dron en Perú." data-magnetico="0.2"><span class="btn__rotulo">Agendar visita técnica gratis</span><svg class="btn__seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+              <p class="obra__cta-nota mono">Instalación con <b>5 años</b> de garantía</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 07 · APP MÓVIL (Teléfono 3D CSS) ================= -->
+      <section class="sec app" id="app" aria-labelledby="app-titulo">
+        <div class="app__palco">
+          <div class="app__fundo" aria-hidden="true"><i class="app__brilho"></i><i class="app__grade-fundo"></i></div>
+          <div class="wrap app__wrap">
+            <div class="app__grade grade">
+              <div class="app__texto">
+                <p class="rotulo"><b>07</b> Monitoreo</p>
+                <h2 class="app__titulo display t-2" id="app-titulo" data-split>Tu planta solar, <span class="sol">en vivo</span> en tu celular.</h2>
+                <p class="app__lead" data-reveal data-reveal-delay=".1">La app de Solsticio te muestra cuánta energía produce tu techo en este instante, cuántos Soles llevas ahorrados y avisa si un panel requiere limpieza.</p>
+                <div class="app__legenda" data-reveal data-reveal-delay=".18">
+                  <ol class="app__regua" aria-hidden="true"><li class="is-ativa"><span>1 día</span><i><b></b></i></li><li><span>1 mes</span><i><b></b></i></li><li><span>1 año</span><i><b></b></i></li><li><span>30 años</span><i><b></b></i></li></ol>
+                  <p class="app__leg-rotulo mono"><i class="app__leg-ponto"></i><span class="app__leg-rotulo-txt">Ahorro de hoy, hasta las 14:04</span></p>
+                  <p class="app__leg-num display num"><span class="app__leg-valor">S/ 33,80</span></p>
+                  <p class="app__leg-txt">43,3 kWh generados desde el amanecer. Aún quedan cuatro horas de sol.</p>
+                </div>
+              </div>
+
+              <div class="app__centro">
+                <div class="cel" role="group" aria-label="App Solsticio en el celular">
+                  <div class="cel__corpo" aria-hidden="true"></div><div class="cel__moldura" aria-hidden="true"></div>
+                  <div class="cel__tela">
+                    <div class="cel__status" aria-hidden="true">
+                      <span class="cel__hora num">14:04</span>
+                      <span class="cel__icones"><svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1" /><rect x="5" y="5.5" width="3" height="6.5" rx="1" /><rect x="10" y="3" width="3" height="9" rx="1" /><rect x="15" y="0" width="3" height="12" rx="1" /></svg><svg viewBox="0 0 27 13"><rect x=".5" y=".5" width="23" height="12" rx="3.6" fill="none" stroke="currentColor" opacity=".4" /><rect x="2.2" y="2.2" width="16" height="8.6" rx="2" /></svg></span>
+                    </div>
+                    <div class="cel__ilha" aria-hidden="true"></div>
+                    <div class="cel__aviso" role="note">
+                      <span class="cel__aviso-icone" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="12,3 20,8 20,16 12,21 4,16 4,8" fill="none" stroke="#080d11" stroke-width="2" /><circle cx="12" cy="12" r="3.5" fill="#080d11" /></svg></span>
+                      <span class="cel__aviso-corpo"><span class="cel__aviso-cab"><b>Solsticio</b><span>ayer</span></span><span class="cel__aviso-txt">Panel 7 con sombra parcial a las 15h. Revisión programada.</span></span>
+                    </div>
+
+                    <div class="zapp">
+                      <header class="zapp__topo">
+                        <div><p class="zapp__local">Casa · Miraflores</p><p class="zapp__sub"><i class="zapp__vivo"></i>En vivo · 8,54 kWp · 14 paneles</p></div>
+                        <span class="zapp__sino" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15Z" /><path d="M10 20.5a2.2 2.2 0 0 0 4 0" /></svg><i class="zapp__sino-badge"></i></span>
+                      </header>
+                      <div class="zapp__anel">
+                        <svg class="zapp__anel-svg" viewBox="0 0 200 200"><defs><linearGradient id="app-anel-grad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f5a623" /><stop offset="1" stop-color="#ffe4a3" /></linearGradient></defs><path class="zapp__anel-trilho" d="M40.6 159.4A84 84 0 1 1 159.4 159.4" pathLength="100" /><path class="zapp__anel-valor" d="M40.6 159.4A84 84 0 1 1 159.4 159.4" pathLength="100" /></svg>
+                        <div class="zapp__anel-centro"><p class="zapp__kw"><span class="zapp__kw-valor num">6,4</span><span class="zapp__kw-un">kW</span></p><p class="zapp__kw-rot">generando ahora</p></div>
+                        <span class="zapp__anel-min num">0</span><span class="zapp__anel-max num">8,54 kWp</span>
+                      </div>
+                      <p class="zapp__fluxo" aria-hidden="true"><span><i class="zapp__f-casa"></i>Casa <b>2,1 kW</b></span><span><i class="zapp__f-rede"></i>Reserva <b>+4,3 kW</b></span></p>
+                      <div class="zapp__abas" role="tablist"><span class="zapp__abas-pilula" aria-hidden="true"></span><button class="zapp__aba" type="button" role="tab" aria-selected="true" data-aba="0">Hoy</button><button class="zapp__aba" type="button" role="tab" aria-selected="false" data-aba="1">Mes</button><button class="zapp__aba" type="button" role="tab" aria-selected="false" data-aba="2">Año</button><button class="zapp__aba" type="button" role="tab" aria-selected="false" data-aba="3">30 a.</button></div>
+                      <div class="zapp__painel">
+                        <div class="zapp__graf-cab"><span class="zapp__graf-un">Potencia · kW</span><span class="zapp__relatorio" aria-hidden="true">Reporte</span></div>
+                        <div class="zapp__graf"><svg class="zapp__graf-svg" viewBox="0 0 350 124" preserveAspectRatio="none"><defs><linearGradient id="app-area-sol" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5a623" stop-opacity=".55" /><stop offset="1" stop-color="#f5a623" stop-opacity="0" /></linearGradient></defs><g class="zapp__grade-y"><line x1="30" y1="0.5" x2="350" y2="0.5" /><line x1="30" y1="62" x2="350" y2="62" /><line x1="30" y1="123.5" x2="350" y2="123.5" /></g><path class="zapp__area--sol" d="" /><path class="zapp__linha" d="" /></svg></div>
+                        <div class="zapp__eixo num"></div>
+                        <dl class="zapp__nums"><div class="zapp__num"><dt>Energía</dt><dd><span class="zapp__v num" data-campo="energia">43,3</span><span class="zapp__u" data-campo="energia-un">kWh</span></dd></div><div class="zapp__num zapp__num--eco"><dt>Ahorro</dt><dd><span class="zapp__v num" data-campo="economia">S/ 33,80</span><span class="zapp__u" data-campo="economia-un"></span></dd></div><div class="zapp__num"><dt>CO₂ evitado</dt><dd><span class="zapp__v num" data-campo="co2">10,4</span><span class="zapp__u" data-campo="co2-un">kg</span></dd></div></dl>
+                      </div>
+                      <div class="zapp__placas"><p class="zapp__placas-cab"><span>Generación por panel</span><span>hoy · kWh</span></p><ol class="zapp__grade-placas"></ol></div>
+                    </div>
+                    <span class="cel__home" aria-hidden="true"></span>
+                  </div>
+                </div>
+              </div>
+
+              <ul class="app__notas">
+                <li class="app__nota" data-alvo="aviso"><p class="app__nota-n mono"><b>01</b> Alertas automáticas</p><p class="app__nota-txt">Polvo costero, sombra o caída del inversor: la app te avisa a ti y a nuestro equipo al minuto.</p></li>
+                <li class="app__nota" data-alvo="relatorio"><p class="app__nota-n mono"><b>02</b> Reporte mensual</p><p class="app__nota-txt">Cada día 1 recibes el balance del mes: kWh generados, Soles ahorrados y emisiones evitadas.</p></li>
+                <li class="app__nota" data-alvo="placa"><p class="app__nota-n mono"><b>03</b> Lectura panel por panel</p><p class="app__nota-txt">Cada módulo tiene su lectura individual para saber exactamente cuál necesita limpieza.</p></li>
+              </ul>
+            </div>
+          </div>
+          <svg class="app__linhas" aria-hidden="true">
+            <g class="app__linha" data-i="0"><path d="M0 0" /><circle class="app__linha-anel" r="7" cx="-50" cy="-50" /><circle class="app__linha-ponto" r="2.6" cx="-50" cy="-50" /></g>
+            <g class="app__linha" data-i="1"><path d="M0 0" /><circle class="app__linha-anel" r="7" cx="-50" cy="-50" /><circle class="app__linha-ponto" r="2.6" cx="-50" cy="-50" /></g>
+            <g class="app__linha" data-i="2"><path d="M0 0" /><circle class="app__linha-anel" r="7" cx="-50" cy="-50" /><circle class="app__linha-ponto" r="2.6" cx="-50" cy="-50" /></g>
+          </svg>
+        </div>
+      </section>
+
+      <!-- ================= 08 · PROYECTOS EN PERÚ (Comparador Antes/Después) ================= -->
+      <section class="sec sec--clara projetos" id="projetos" aria-labelledby="projetos-titulo">
+        <div class="wrap">
+          <header class="projetos__cab grade">
+            <div class="projetos__abre">
+              <p class="rotulo"><b>08</b> Proyectos en Perú</p>
+              <h2 class="projetos__titulo display t-1" id="projetos-titulo" data-split>Ellos ya dejaron de <span class="sol">alquilar</span>.</h2>
+            </div>
+            <p class="projetos__lead lead" data-reveal>Residencia en La Molina, hotel boutique en Arequipa, fundo agroexportador en Ica y almacén en Lurín. Cuatro arquitecturas, cuatro recibos que cayeron hasta 92%.</p>
+          </header>
+
+          <ul class="projetos__placar grade">
+            <li class="projetos__marco" data-reveal><i class="projetos__regua"><b></b></i><p class="projetos__marco-rot mono">Sistemas en Perú</p><p class="projetos__marco-num display num"><span data-contar="1400">1.400</span><span class="projetos__un projetos__un--mais">+</span></p><p class="projetos__marco-txt">desde 2014 en costa, sierra y selva</p></li>
+            <li class="projetos__marco" data-reveal data-reveal-delay=".08"><i class="projetos__regua"><b></b></i><p class="projetos__marco-rot mono">Potencia instalada</p><p class="projetos__marco-num display num"><span data-contar="12">12</span><span class="projetos__un">MWp</span></p><p class="projetos__marco-txt">equivalente a 19.600 módulos bajo el sol</p></li>
+            <li class="projetos__marco" data-reveal data-reveal-delay=".16"><i class="projetos__regua"><b></b></i><p class="projetos__marco-rot mono">Ahorro para clientes</p><p class="projetos__marco-num display num"><span class="projetos__un projetos__un--rs">S/</span><span data-contar="14">14</span><span class="projetos__un">M</span></p><p class="projetos__marco-txt">al año, que ya no se van al recibo de luz</p></li>
+          </ul>
+        </div>
+
+        <ol class="projetos__casos">
+          <!-- 01 · La Molina, Lima -->
+          <li class="caso caso--esq">
+            <div class="wrap">
+              <div class="caso__grade grade">
+                <figure class="caso__foto">
+                  <div class="caso__quadro">
+                    <div class="caso__camada caso__camada--antes">
+                      <img class="caso__img" src="./img/casa-costa.svg" alt="Residencia moderna en La Molina antes del proyecto solar" loading="lazy" draggable="false" />
+                      <p class="caso__selo caso__selo--antes"><span class="caso__selo-rot mono">Antes</span><span class="caso__selo-valor num">S/ 650<small>/mes</small></span></p>
+                    </div>
+                    <div class="caso__camada caso__camada--depois" aria-hidden="true">
+                      <img class="caso__img" src="./img/casa-costa.svg" alt="" loading="lazy" draggable="false" />
+                      <p class="caso__selo caso__selo--depois"><span class="caso__selo-rot mono">Después</span><span class="caso__selo-valor num">S/ 62<small>/mes</small></span></p>
+                    </div>
+                    <div class="caso__alca" aria-hidden="true"><span class="caso__corte mono num">−90% en recibo</span><span class="caso__puxador"><svg viewBox="0 0 24 24"><path d="M9.5 7.5 5 12l4.5 4.5M14.5 7.5 19 12l-4.5 4.5" /></svg></span></div>
+                    <input class="caso__range" type="range" min="5" max="95" value="50" aria-label="Comparar recibo antes y después, casa en La Molina, Lima" />
+                  </div>
+                </figure>
+                <div class="caso__texto">
+                  <p class="caso__rot mono" data-reveal><b>01</b> Residencial</p>
+                  <h3 class="caso__titulo display" data-split>Casa en La Molina, Lima</h3>
+                  <dl class="caso__dados" data-reveal data-reveal-grupo>
+                    <div><dt>Paneles</dt><dd class="num">14</dd></div>
+                    <div><dt>Potencia</dt><dd class="num">8,54<small>kWp</small></dd></div>
+                    <div><dt>Retorno</dt><dd class="num">3,8<small>años</small></dd></div>
+                    <div class="caso__eco"><dt>Ahorro en 25 años</dt><dd class="num"><small>S/</small> 386<small>mil</small></dd></div>
+                  </dl>
+                  <blockquote class="caso__fala" data-reveal data-reveal-delay=".1">
+                    <p>“Llevamos dos veranos abriendo el recibo de luz sin miedo. La bomba de piscina y el aire acondicionado funcionan con el sol del techo.”</p>
+                    <footer class="caso__quem"><img src="./img/cliente-elena.jpg" alt="Verónica Paredes" loading="lazy" /><span><cite>Verónica Paredes</cite><span class="mono">Propietaria · La Molina, Lima</span></span></footer>
+                  </blockquote>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- 02 · Yanahuara, Arequipa -->
+          <li class="caso caso--dir">
+            <div class="wrap">
+              <div class="caso__grade grade">
+                <figure class="caso__foto">
+                  <div class="caso__quadro">
+                    <div class="caso__camada caso__camada--antes">
+                      <img class="caso__img" src="./img/casa-andina.svg" alt="Casona de sillar en Yanahuara, Arequipa antes del sistema solar" loading="lazy" draggable="false" />
+                      <p class="caso__selo caso__selo--antes"><span class="caso__selo-rot mono">Antes</span><span class="caso__selo-valor num">S/ 3.200<small>/mes</small></span></p>
+                    </div>
+                    <div class="caso__camada caso__camada--depois" aria-hidden="true">
+                      <img class="caso__img" src="./img/casa-andina.svg" alt="" loading="lazy" draggable="false" />
+                      <p class="caso__selo caso__selo--depois"><span class="caso__selo-rot mono">Después</span><span class="caso__selo-valor num">S/ 290<small>/mes</small></span></p>
+                    </div>
+                    <div class="caso__alca" aria-hidden="true"><span class="caso__corte mono num">−91% en recibo</span><span class="caso__puxador"><svg viewBox="0 0 24 24"><path d="M9.5 7.5 5 12l4.5 4.5M14.5 7.5 19 12l-4.5 4.5" /></svg></span></div>
+                    <input class="caso__range" type="range" min="5" max="95" value="50" aria-label="Comparar recibo antes y después, hotel boutique en Arequipa" />
+                  </div>
+                </figure>
+                <div class="caso__texto">
+                  <p class="caso__rot mono" data-reveal><b>02</b> Comercio · hotelería</p>
+                  <h3 class="caso__titulo display" data-split>Hotel Boutique Sillar, Arequipa</h3>
+                  <dl class="caso__dados" data-reveal data-reveal-grupo>
+                    <div><dt>Paneles</dt><dd class="num">42</dd></div>
+                    <div><dt>Potencia</dt><dd class="num">25,6<small>kWp</small></dd></div>
+                    <div><dt>Retorno</dt><dd class="num">2,6<small>años</small></dd></div>
+                    <div class="caso__eco"><dt>Ahorro en 25 años</dt><dd class="num"><small>S/</small> 1,9<small>M</small></dd></div>
+                  </dl>
+                  <blockquote class="caso__fala" data-reveal data-reveal-delay=".1">
+                    <p>“Con la radiación de altura de Arequipa todo el año, las bombas de calor, lavandería y climatización redujeron su gasto eléctrico a menos de la décima parte.”</p>
+                    <footer class="caso__quem"><span class="caso__avatar-mono" aria-hidden="true">MC</span><span><cite>Martín Chávez</cite><span class="mono">Director · Yanahuara, Arequipa</span></span></footer>
+                  </blockquote>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- 03 · Valle Alto, Ica -->
+          <li class="caso caso--esq">
+            <div class="wrap">
+              <div class="caso__grade grade">
+                <figure class="caso__foto">
+                  <div class="caso__quadro">
+                    <div class="caso__camada caso__camada--antes">
+                      <img class="caso__img" src="./img/caso-finca.jpg" alt="Planta solar sobre suelo en fundo agrícola de Ica" loading="lazy" draggable="false" />
+                      <p class="caso__selo caso__selo--antes"><span class="caso__selo-rot mono">Antes</span><span class="caso__selo-valor num">S/ 9.400<small>/mes</small></span></p>
+                    </div>
+                    <div class="caso__camada caso__camada--depois" aria-hidden="true">
+                      <img class="caso__img" src="./img/caso-finca.jpg" alt="" loading="lazy" draggable="false" />
+                      <p class="caso__selo caso__selo--depois"><span class="caso__selo-rot mono">Después</span><span class="caso__selo-valor num">S/ 740<small>/mes</small></span></p>
+                    </div>
+                    <div class="caso__alca" aria-hidden="true"><span class="caso__corte mono num">−92% en recibo</span><span class="caso__puxador"><svg viewBox="0 0 24 24"><path d="M9.5 7.5 5 12l4.5 4.5M14.5 7.5 19 12l-4.5 4.5" /></svg></span></div>
+                    <input class="caso__range" type="range" min="5" max="95" value="50" aria-label="Comparar recibo antes y después, fundo agrícola en Ica" />
+                  </div>
+                </figure>
+                <div class="caso__texto">
+                  <p class="caso__rot mono" data-reveal><b>03</b> Agroindustria · bombeo solar</p>
+                  <h3 class="caso__titulo display" data-split>Fundo Valle Alto, Ica</h3>
+                  <dl class="caso__dados" data-reveal data-reveal-grupo>
+                    <div><dt>Paneles</dt><dd class="num">138<small>en suelo</small></dd></div>
+                    <div><dt>Potencia</dt><dd class="num">84,2<small>kWp</small></dd></div>
+                    <div><dt>Retorno</dt><dd class="num">2,4<small>años</small></dd></div>
+                    <div class="caso__eco"><dt>Ahorro en 25 años</dt><dd class="num"><small>S/</small> 5,6<small>M</small></dd></div>
+                  </dl>
+                  <blockquote class="caso__fala" data-reveal data-reveal-delay=".1">
+                    <p>“El riego tecnificado en Ica trabaja justo en las horas de máxima radiación. El sistema se pagó antes de la tercera cosecha.”</p>
+                    <footer class="caso__quem"><img src="./img/cliente-lucia.jpg" alt="Lucía Mendoza" loading="lazy" /><span><cite>Lucía Mendoza</cite><span class="mono">Productora · Valle de Ica</span></span></footer>
+                  </blockquote>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- 04 · Lurín, Lima Sur -->
+          <li class="caso caso--dir">
+            <div class="wrap">
+              <div class="caso__grade grade">
+                <figure class="caso__foto">
+                  <div class="caso__quadro">
+                    <div class="caso__camada caso__camada--antes">
+                      <img class="caso__img" src="./img/caso-nave.svg" alt="Almacén logístico en Lurín, Lima Sur con techo solar" loading="lazy" draggable="false" />
+                      <p class="caso__selo caso__selo--antes"><span class="caso__selo-rot mono">Antes</span><span class="caso__selo-valor num">S/ 28.500<small>/mes</small></span></p>
+                    </div>
+                    <div class="caso__camada caso__camada--depois" aria-hidden="true">
+                      <img class="caso__img" src="./img/caso-nave.svg" alt="" loading="lazy" draggable="false" />
+                      <p class="caso__selo caso__selo--depois"><span class="caso__selo-rot mono">Después</span><span class="caso__selo-valor num">S/ 2.350<small>/mes</small></span></p>
+                    </div>
+                    <div class="caso__alca" aria-hidden="true"><span class="caso__corte mono num">−92% en recibo</span><span class="caso__puxador"><svg viewBox="0 0 24 24"><path d="M9.5 7.5 5 12l4.5 4.5M14.5 7.5 19 12l-4.5 4.5" /></svg></span></div>
+                    <input class="caso__range" type="range" min="5" max="95" value="50" aria-label="Comparar recibo antes y después, almacén logístico en Lurín" />
+                  </div>
+                </figure>
+                <div class="caso__texto">
+                  <p class="caso__rot mono" data-reveal><b>04</b> Industria y logística</p>
+                  <h3 class="caso__titulo display" data-split>Almacén Logístico Sur, Lurín</h3>
+                  <dl class="caso__dados" data-reveal data-reveal-grupo>
+                    <div><dt>Paneles</dt><dd class="num">440</dd></div>
+                    <div><dt>Potencia</dt><dd class="num">268<small>kWp</small></dd></div>
+                    <div><dt>Retorno</dt><dd class="num">2,3<small>años</small></dd></div>
+                    <div class="caso__eco"><dt>Ahorro en 25 años</dt><dd class="num"><small>S/</small> 17,2<small>M</small></dd></div>
+                  </dl>
+                  <div class="caso__barras" data-reveal data-reveal-delay=".1">
+                    <p class="caso__barras-rot mono">Recibo eléctrico mensual</p>
+                    <div class="caso__barra caso__barra--antes"><span class="mono">Antes</span><i><b></b></i><span class="num">S/ 28.500</span></div>
+                    <div class="caso__barra caso__barra--depois"><span class="mono">Después</span><i><b style="--parte:0.082"></b></i><span class="num">S/ 2.350</span></div>
+                    <p class="caso__barras-txt">Son S/ 26.150 al mes que regresan directamente a la operación logística.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ol>
+
+        <p class="wrap projetos__nota">Ahorro proyectado a 25 años con reajuste tarifario del 6% anual y degradación de módulos del 0,4%/año. Casos ilustrativos en Perú.</p>
+      </section>
+
+      <!-- ================= 09 · INVERSIÓN (Fondo Oro Solar + Zoom dinámico) ================= -->
+      <section class="sec sec--sol inv" id="investimento" aria-labelledby="inv-titulo">
+        <div class="inv__brilho" aria-hidden="true"></div>
+        <div class="wrap">
+          <header class="inv__cab grade">
+            <p class="rotulo inv__rotulo" data-reveal><b>09</b> Inversión</p>
+            <h2 class="display t-2 inv__titulo" id="inv-titulo" data-split>Tu dinero rinde más sobre el techo.</h2>
+            <p class="lead inv__lead" data-reveal data-reveal-delay=".15">
+              Los mismos <b class="num">S/ 26.500</b> durante 25 años en tres destinos: cuenta de ahorros, depósito a plazo fijo en Soles o 14 paneles solares en tu casa.
+            </p>
+          </header>
+        </div>
+
+        <div class="inv__palco">
+          <div class="wrap inv__palco-wrap">
+            <div class="inv__barra">
+              <div class="inv__modo" role="group" aria-label="Modalidad de pago">
+                <span class="inv__modo-marca" aria-hidden="true"></span>
+                <button class="inv__modo-btn" type="button" data-modo="avista" aria-pressed="true">Al contado</button>
+                <button class="inv__modo-btn" type="button" data-modo="financiado" aria-pressed="false">Financiado</button>
+              </div>
+              <p class="inv__legenda mono">
+                <span class="inv__legenda-item"><i class="inv__traco inv__traco--sol"></i>Energía solar</span>
+                <span class="inv__legenda-item"><i class="inv__traco inv__traco--cdi"></i>Plazo fijo 6,5%</span>
+                <span class="inv__legenda-item"><i class="inv__traco inv__traco--poup"></i>Ahorros 3,5%</span>
+              </p>
+            </div>
+
+            <figure class="inv__grafico">
+              <div class="inv__resumo">
+                <p class="inv__kicker mono"><span>Beneficio acumulado</span> · año <span class="inv__ano num">25</span></p>
+                <p class="inv__grande display num"><span class="inv__grande-valor">S/ 274 mil</span></p>
+                <p class="inv__frase"><span class="inv__frase-txt">2,1× lo que rinde un depósito a plazo en Soles.</span></p>
+
+                <dl class="inv__fatos inv__painel" data-painel="avista">
+                  <div class="inv__fato"><dt class="mono">Inversión llave en mano</dt><dd class="num">S/ 26.500</dd></div>
+                  <div class="inv__fato"><dt class="mono">Amortización</dt><dd class="num">4 años y 6 meses</dd></div>
+                  <div class="inv__fato"><dt class="mono">Rentabilidad anual (TIR)</dt><dd class="num">23% anual</dd></div>
+                  <div class="inv__fato"><dt class="mono">Recibo mensual</dt><dd class="num">S/ 480 → S/ 44</dd></div>
+                </dl>
+
+                <div class="inv__painel inv__compara" data-painel="financiado" hidden>
+                  <p class="inv__destaque display">La cuota mensual se paga con el ahorro de tu recibo.</p>
+                  <div class="inv__hbarras">
+                    <div class="inv__hlinha"><p class="inv__hrot mono">Recibo actual</p><p class="inv__hval num">S/ 480</p><div class="inv__htrilho"><span class="inv__hbloco inv__hbloco--conta" style="--w:1"></span></div></div>
+                    <div class="inv__hlinha"><p class="inv__hrot mono">Con financiamiento solar</p><p class="inv__hval num">S/ 512</p><div class="inv__htrilho"><span class="inv__hbloco inv__hbloco--parcela" style="--w:0.9"></span><span class="inv__hbloco inv__hbloco--residual" style="--w:0.1"></span></div></div>
+                  </div>
+                  <p class="inv__compara-nota">72 cuotas de <b>S/ 468</b> + <b>S/ 44</b> cargo mínimo. Luego disfrutas 19 años de energía casi gratis.</p>
+                </div>
+              </div>
+              <div class="inv__svg" aria-hidden="true"></div>
+            </figure>
+
+            <p class="inv__nota">Ejemplo calculado para 8,54 kWp en Lima con recibo inicial de S/ 480/mes y reajuste tarifario de 6% anual.</p>
+          </div>
+        </div>
+
+        <div class="wrap">
+          <div class="inv__garantias grade">
+            <div class="inv__gar-cab">
+              <h3 class="display t-3 inv__gar-titulo" data-split>Garantía por escrito, año a año.</h3>
+              <p class="inv__gar-txt" data-reveal data-reveal-delay=".1">El gráfico llega a 25 años, pero los módulos garantizan producción por escrito hasta el año 30.</p>
+              <div class="inv__precos" data-reveal data-reveal-delay=".15">
+                <p class="inv__precos-tit mono">Precio instalado por kWp (en Soles)</p>
+                <ol class="inv__precos-lista">
+                  <li style="--w: 1"><span class="inv__precos-faixa mono">hasta 5 kWp</span><span class="inv__precos-barra"></span><b class="num">S/ 3.450</b></li>
+                  <li class="is-exemplo" style="--w: 0.9"><span class="inv__precos-faixa mono">hasta 15 kWp · ejemplo</span><span class="inv__precos-barra"></span><b class="num">S/ 3.100</b></li>
+                  <li style="--w: 0.77"><span class="inv__precos-faixa mono">hasta 75 kWp</span><span class="inv__precos-barra"></span><b class="num">S/ 2.650</b></li>
+                  <li style="--w: 0.67"><span class="inv__precos-faixa mono">más de 75 kWp</span><span class="inv__precos-barra"></span><b class="num">S/ 2.300</b></li>
+                </ol>
+                <p class="inv__precos-nota">Incluye paneles, inversor, estructura de aluminio, proyecto CIP, protecciones e instalación completa.</p>
+              </div>
+            </div>
+
+            <div class="regua">
+              <ol class="regua__linhas">
+                <li class="regua__linha" style="--anos: 5"><p class="regua__nome">Instalación Solsticio</p><div class="regua__trilho"><div class="regua__escala"><span class="regua__resto"></span><span class="regua__barra"></span><span class="regua__fim"><span class="regua__ponto"></span><span class="regua__valor num"><b>5</b> años</span></span></div></div><p class="regua__nota">Mano de obra, estructura y estanqueidad del techo con técnicos propios.</p></li>
+                <li class="regua__linha" style="--anos: 10"><p class="regua__nome">Inversor solar</p><div class="regua__trilho"><div class="regua__escala"><span class="regua__resto"></span><span class="regua__barra"></span><span class="regua__fim"><span class="regua__ponto"></span><span class="regua__valor num"><b>10</b> años</span></span></div></div><p class="regua__nota">Garantía oficial de fábrica gestionada directamente en Perú.</p></li>
+                <li class="regua__linha" style="--anos: 15"><p class="regua__nome">Panel · producto</p><div class="regua__trilho"><div class="regua__escala"><span class="regua__resto"></span><span class="regua__barra"></span><span class="regua__fim"><span class="regua__ponto"></span><span class="regua__valor num"><b>15</b> años</span></span></div></div><p class="regua__nota">Cobertura frente a defectos en vidrio templado, marco y células.</p></li>
+                <li class="regua__linha regua__linha--perf" style="--anos: 30">
+                  <p class="regua__nome">Panel · rendimiento lineal</p>
+                  <div class="regua__trilho"><div class="regua__escala"><svg class="regua__curva" viewBox="0 0 300 40" preserveAspectRatio="none"><defs><linearGradient id="regua-luz" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff4e2" stop-opacity="0.62" /><stop offset="1" stop-color="#fff4e2" stop-opacity="0" /></linearGradient></defs><line class="regua__curva-ref" x1="0" y1="0" x2="300" y2="0" /><path class="regua__curva-area" d="M0 0 L10 2 L300 25.2 L300 40 L0 40 Z" /><path class="regua__curva-linha" d="M0 0 L10 2 L300 25.2" /></svg><span class="regua__pct regua__pct--ini mono">100%</span><span class="regua__pct regua__pct--fim mono">87,4%</span><span class="regua__resto"></span><span class="regua__barra"></span><span class="regua__fim"><span class="regua__ponto"></span><span class="regua__valor num"><b>30</b> años</span></span></div></div>
+                  <p class="regua__nota">Mínimo garantizado del <b>87,4%</b> en el año 30 (degradación máxima 0,4% anual).</p>
+                </li>
+              </ol>
+              <div class="regua__marco25" aria-hidden="true"><span>el gráfico termina aquí</span></div>
+              <div class="regua__eixo" aria-hidden="true"><div class="regua__escala"><span class="regua__marca" style="--a: 0">0</span><span class="regua__marca" style="--a: 5">5</span><span class="regua__marca" style="--a: 10">10</span><span class="regua__marca" style="--a: 15">15</span><span class="regua__marca" style="--a: 20">20</span><span class="regua__marca" style="--a: 25">25</span><span class="regua__marca" style="--a: 30">30 años</span></div></div>
+            </div>
+
+            <div class="inv__cta" data-reveal>
+              <p class="inv__cta-txt">¿Quieres este cálculo con tu recibo y tu ciudad del Perú?</p>
+              <div class="inv__cta-btns">
+                <a class="btn btn--escuro" href="#simulador" data-magnetico="0.2"><span class="btn__rotulo">Simular mi recibo</span></a>
+                <a class="btn btn--linha" data-whatsapp="¡Hola! Quiero una propuesta solar en Soles con Solsticio Perú."><span class="btn__rotulo">Pedir propuesta en Soles</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 10 · PREGUNTAS FRECUENTES ================= -->
+      <section class="sec sec--clara faq" id="faq" aria-labelledby="faq-titulo">
+        <svg class="faq__defs" width="0" height="0" aria-hidden="true" style="position:absolute"><defs><clipPath id="faq-ceu" clipPathUnits="userSpaceOnUse"><rect x="-10" y="-10" width="60" height="34.5" /></clipPath></defs></svg>
+        <div class="wrap">
+          <div class="faq__grade grade">
+            <div class="faq__lado">
+              <p class="rotulo" data-reveal><b>10</b> Dudas frecuentes</p>
+              <h2 class="display t-2 faq__titulo" id="faq-titulo" data-split>Preguntas claras. Respuestas con datos.</h2>
+              <aside class="faq__cartao" data-reveal data-reveal-delay=".1">
+                <div class="faq__cartao-topo">
+                  <svg class="faq__cartao-sol" viewBox="0 0 28 28" aria-hidden="true">
+                    <polygon points="14,3 22,8 25,14 22,20 14,25 6,20 3,14 6,8" fill="none" stroke="currentColor" stroke-width="1.6" />
+                    <circle cx="14" cy="14" r="4.5" fill="var(--sol)" />
+                  </svg>
+                  <p class="faq__cartao-kicker mono">Ingeniería Solsticio · CIP Perú</p>
+                </div>
+                <p class="faq__cartao-tit display">¿Sigues con dudas? Habla con un ingeniero.</p>
+                <p class="faq__cartao-txt">Envíanos una foto de tu recibo de luz y tu distrito. Te atiende un ingeniero solar colegiado y la visita con dron en Lima es gratis.</p>
+                <a class="btn btn--escuro" data-whatsapp="¡Hola! Tengo una consulta técnica y quiero hablar con un ingeniero de Solsticio Perú." data-magnetico="0.2"><span class="btn__rotulo">Hablar con un ingeniero</span><svg class="btn__seta" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12 12 4M5.5 4H12v6.5" /></svg></a>
+                <ul class="faq__cartao-dados"><li><b class="num">4,9</b> <span class="mono">nota</span></li><li><b class="num">1.400+</b> <span class="mono">sistemas</span></li><li><span class="mono">desde</span> <b class="num">2014</b></li></ul>
+                <p class="faq__cartao-hora mono">Lun. a vie., 8:30 a 18:30 · sáb., 9:00 a 13:00</p>
+              </aside>
+            </div>
+
+            <div class="faq__lista" data-reveal data-reveal-grupo>
+              <div class="faq__item">
+                <h3 class="faq__q"><button class="faq__botao" type="button"><span class="faq__num mono">01</span><span class="faq__pergunta">¿Funciona en Lima cuando hay cielo gris o neblina?</span><span class="faq__icone"><svg viewBox="0 0 40 40"><g class="faq__icone-raios"><line x1="20" y1="6.5" x2="20" y2="9.5" /><line x1="10.6" y1="10.4" x2="12.7" y2="12.5" /><line x1="29.4" y1="10.4" x2="27.3" y2="12.5" /></g><g class="faq__icone-ceu"><circle class="faq__icone-sol" cx="20" cy="20.5" r="6" /></g><line class="faq__icone-hz" x1="9" y1="24.5" x2="31" y2="24.5" /></svg></span></button></h3>
+                <div class="faq__resposta"><div class="faq__corpo-wrap"><div class="faq__corpo"><p class="faq__curta display">Genera con luz difusa. Nunca se apaga.</p><p>Los módulos N-type TOPCon captan radiación difusa incluso bajo el cielo nublado del invierno limeño, produciendo entre el 30% y 55% de su pico, y dimensionamos tu planta según el promedio anual de tu distrito.</p><figure class="faq__dado"><div class="faq__barra-l"><span class="mono">Sol pleno</span><span class="faq__barra-trilho"><i style="--de:0;--ate:1"></i></span><span class="faq__barra-val num">100%</span></div><div class="faq__barra-l"><span class="mono">Neblina Lima</span><span class="faq__barra-trilho"><i class="faq__faixa" style="--de:0.30;--ate:0.55"></i></span><span class="faq__barra-val num">30–55%</span></div></figure></div></div></div>
+              </div>
+              <div class="faq__item">
+                <h3 class="faq__q"><button class="faq__botao" type="button"><span class="faq__num mono">02</span><span class="faq__pergunta">¿De dónde viene la energía durante la noche?</span><span class="faq__icone"><svg viewBox="0 0 40 40"><g class="faq__icone-raios"><line x1="20" y1="6.5" x2="20" y2="9.5" /><line x1="10.6" y1="10.4" x2="12.7" y2="12.5" /><line x1="29.4" y1="10.4" x2="27.3" y2="12.5" /></g><g class="faq__icone-ceu"><circle class="faq__icone-sol" cx="20" cy="20.5" r="6" /></g><line class="faq__icone-hz" x1="9" y1="24.5" x2="31" y2="24.5" /></svg></span></button></h3>
+                <div class="faq__resposta"><div class="faq__corpo-wrap"><div class="faq__corpo"><p class="faq__curta display">De baterías de litio o de la red automáticamente.</p><p>De día alimentas toda la casa directamente y cargas baterías (en sistemas híbridos) o reduces el consumo diurno al mínimo; de noche la transición es automática y sin cortes.</p><figure class="faq__dado"><div class="faq__dia"><span class="faq__dia-noite" style="--de:0;--ate:0.25"></span><svg class="faq__dia-sino" viewBox="0 0 240 40" preserveAspectRatio="none"><path d="M0 40 C 30 40, 45 2, 120 2 S 210 40, 240 40" /></svg><span class="faq__dia-noite" style="--de:0.75;--ate:1"></span></div><div class="faq__dia-eixo mono"><span>00h</span><span>06h</span><span>12h</span><span>18h</span><span>24h</span></div></figure></div></div></div>
+              </div>
+              <div class="faq__item">
+                <h3 class="faq__q"><button class="faq__botao" type="button"><span class="faq__num mono">03</span><span class="faq__pergunta">¿El recibo de luz llega a cero Soles?</span><span class="faq__icone"><svg viewBox="0 0 40 40"><g class="faq__icone-raios"><line x1="20" y1="6.5" x2="20" y2="9.5" /><line x1="10.6" y1="10.4" x2="12.7" y2="12.5" /><line x1="29.4" y1="10.4" x2="27.3" y2="12.5" /></g><g class="faq__icone-ceu"><circle class="faq__icone-sol" cx="20" cy="20.5" r="6" /></g><line class="faq__icone-hz" x1="9" y1="24.5" x2="31" y2="24.5" /></svg></span></button></h3>
+                <div class="faq__resposta"><div class="faq__corpo-wrap"><div class="faq__corpo"><p class="faq__curta display">Permanece el cargo fijo mínimo (~85% a 92% de ahorro).</p><p>En un recibo promedio de S/ 480, el cargo fijo, alumbrado público y reposición suman alrededor de S/ 26–44; todo el consumo energético restante puede cubrirse con tus paneles.</p><figure class="faq__dado"><div class="faq__pilha"><i class="faq__pilha-eco" style="--w:0.90"></i><i class="faq__pilha-min" style="--w:0.06"></i><i class="faq__pilha-fio" style="--w:0.04"></i></div><div class="faq__pilha-leg"><p><span class="mono">Ahorro</span> <b class="num">S/ 436</b></p><p><span class="mono">Cargo fijo</span> <b class="num">S/ 26</b></p><p><span class="mono">Alumbrado</span> <b class="num">S/ 18</b></p></div></figure></div></div></div>
+              </div>
+              <div class="faq__item">
+                <h3 class="faq__q"><button class="faq__botao" type="button"><span class="faq__num mono">04</span><span class="faq__pergunta">¿Necesita mucho mantenimiento por el polvo de la ciudad?</span><span class="faq__icone"><svg viewBox="0 0 40 40"><g class="faq__icone-raios"><line x1="20" y1="6.5" x2="20" y2="9.5" /><line x1="10.6" y1="10.4" x2="12.7" y2="12.5" /><line x1="29.4" y1="10.4" x2="27.3" y2="12.5" /></g><g class="faq__icone-ceu"><circle class="faq__icone-sol" cx="20" cy="20.5" r="6" /></g><line class="faq__icone-hz" x1="9" y1="24.5" x2="31" y2="24.5" /></svg></span></button></h3>
+                <div class="faq__resposta"><div class="faq__corpo-wrap"><div class="faq__corpo"><p class="faq__curta display">Solo lavado con agua 2 a 3 veces al año.</p><p>Sin partes móviles ni desgaste mecánico. En zonas costeras o secas recomendamos un enjuague suave cada 4 meses; la app te avisa si baja el rendimiento.</p><figure class="faq__dado faq__dado--numeros"><p><b class="num">2–3</b><span class="mono">limpiezas al año</span></p><p><b class="num">0</b><span class="mono">piezas móviles</span></p><p><b class="num">24 h</b><span class="mono">monitoreo app</span></p></figure></div></div></div>
+              </div>
+              <div class="faq__item">
+                <h3 class="faq__q"><button class="faq__botao" type="button"><span class="faq__num mono">05</span><span class="faq__pergunta">¿Mi techo de concreto o teja aguanta el peso?</span><span class="faq__icone"><svg viewBox="0 0 40 40"><g class="faq__icone-raios"><line x1="20" y1="6.5" x2="20" y2="9.5" /><line x1="10.6" y1="10.4" x2="12.7" y2="12.5" /><line x1="29.4" y1="10.4" x2="27.3" y2="12.5" /></g><g class="faq__icone-ceu"><circle class="faq__icone-sol" cx="20" cy="20.5" r="6" /></g><line class="faq__icone-hz" x1="9" y1="24.5" x2="31" y2="24.5" /></svg></span></button></h3>
+                <div class="faq__resposta"><div class="faq__corpo-wrap"><div class="faq__corpo"><p class="faq__curta display">Sí, pesa apenas 14 kg por m².</p><p>Es menos de un tercio del peso de una cubierta de teja tradicional. Además verificamos la losa o tijeral durante la visita técnica gratuita.</p><figure class="faq__dado"><div class="faq__barra-l"><span class="mono">Paneles + aluminio</span><span class="faq__barra-trilho"><i style="--de:0;--ate:0.31"></i></span><span class="faq__barra-val num">14 kg/m²</span></div><div class="faq__barra-l"><span class="mono">Teja cerámica</span><span class="faq__barra-trilho"><i class="faq__barra-ref" style="--de:0;--ate:1"></i></span><span class="faq__barra-val num">45 kg/m²</span></div></figure></div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 11 · CIERRE (Ocaso → Noche) + RODAPÉ ================= -->
+      <section class="sec final" id="final" aria-labelledby="final-titulo">
+        <div class="final__cena">
+          <div class="final__alto">
+            <div class="final__ceu" aria-hidden="true">
+              <div class="final__faixa"></div>
+              <svg class="final__estrelas" preserveAspectRatio="none"></svg>
+              <div class="final__arrebol"></div>
+              <div class="final__sol"><div class="final__sol-luz"></div><div class="final__sol-disco"></div><div class="final__sol-disco final__sol-disco--rubro"></div></div>
+              <div class="final__raios"></div>
+            </div>
+
+            <div class="final__identidade" aria-hidden="true">
+              <div class="final__marca-halo"></div>
+              <p class="final__selo mono">
+                <svg class="final__selo-prisma" viewBox="0 0 28 28"><polygon points="14,2 23,7 26,14 23,21 14,26 5,21 2,14 5,7" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="14" cy="14" r="4.2" fill="currentColor"/></svg>
+                <span>Arquitectura fotovoltaica · Perú</span>
+              </p>
+              <p class="final__marca-titulo display">solsticio</p>
+              <p class="final__specs mono"><span>N-TYPE TOPCon · 610 W</span><i></i><span>EFICIENCIA 22,8%</span><i></i><span>MONITOREO 24/7</span></p>
+            </div>
+
+            <div class="final__horizonte" aria-hidden="true">
+              <svg class="final__cordilheira" viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 120V82L130 48L260 88L410 32L560 78L720 44L880 84L1040 28L1190 76L1330 52L1440 78V120Z"/></svg>
+              <div class="final__matriz">
+                <div class="final__trilho final__trilho--sup"></div>
+                <div class="final__matriz-grade">
+                  <div class="final__painel"><div class="final__painel-celulas"></div><div class="final__painel-glint"></div><span class="final__led"></span></div>
+                  <div class="final__painel"><div class="final__painel-celulas"></div><div class="final__painel-glint"></div><span class="final__led"></span></div>
+                  <div class="final__painel"><div class="final__painel-celulas"></div><div class="final__painel-glint"></div><span class="final__led"></span></div>
+                  <div class="final__painel"><div class="final__painel-celulas"></div><div class="final__painel-glint"></div><span class="final__led"></span></div>
+                  <div class="final__painel"><div class="final__painel-celulas"></div><div class="final__painel-glint"></div><span class="final__led"></span></div>
+                  <div class="final__painel"><div class="final__painel-celulas"></div><div class="final__painel-glint"></div><span class="final__led"></span></div>
+                  <div class="final__painel"><div class="final__painel-celulas"></div><div class="final__painel-glint"></div><span class="final__led"></span></div>
+                  <div class="final__painel"><div class="final__painel-celulas"></div><div class="final__painel-glint"></div><span class="final__led"></span></div>
+                </div>
+                <div class="final__trilho final__trilho--inf"></div>
+              </div>
+              <div class="final__fluxo-eixo"><i></i></div>
+              <div class="final__linha"></div>
+              <div class="final__linha final__linha--quente"></div>
+            </div>
+            <div class="final__hud wrap" aria-hidden="true"><p class="final__hud-item mono"><span class="final__hud-sol"></span><span data-final-hud="hora">18:30</span> · <span>puesta de sol</span></p><p class="final__hud-item mono"><span>8,54 kWp</span> · ahora <span data-final-hud="pot">0,0 kW</span> · hoy <span data-final-hud="hoje">44,8 kWh</span></p></div>
+          </div>
+
+          <div class="final__terra wrap">
+            <div class="final__palco-txt">
+              <div class="final__dia">
+                <div class="final__dia-txts">
+                  <p class="final__kicker mono">18:30 · cierre de un día soleado</p>
+                  <p class="final__dia-tit display">Hoy, 8,54 kWp en tu techo generaron <span class="sol num" data-final="kwh">44,8 kWh</span>.</p>
+                  <p class="final__dia-txt">Desde el amanecer hasta este instante mientras recorrías la página. Son <b class="num" data-final="reais">S/ 35</b> de electricidad que hoy no pagaste a la concesionaria.</p>
+                </div>
+                <figure class="final__curva" aria-hidden="true"><svg class="final__curva-svg"></svg></figure>
+              </div>
+              <div class="final__chamada">
+                <h2 class="final__titulo display" id="final-titulo">Mañana el sol vuelve a salir. <span class="final__titulo-b">Ponlo a trabajar para ti.</span></h2>
+                <div class="final__acoes">
+                  <a class="btn final__btn" href="#simulador" data-magnetico="0.25"><span class="btn__rotulo">Simular mi ahorro</span><svg class="btn__seta" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" /></svg></a>
+                  <a class="btn btn--linha final__btn" data-whatsapp="¡Hola! Quiero solicitar una visita técnica gratuita de Solsticio en Perú." data-magnetico="0.2"><span class="btn__rotulo">Solicitar visita técnica gratis</span><svg class="btn__seta" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12 12 4M5.5 4H12v6.5" /></svg></a>
+                </div>
+                <p class="final__nota mono">Visita con dron en 48 h · proyecto en 48 h · en todo el Perú</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="rodape" role="contentinfo">
+          <div class="wrap">
+            <div class="rodape__topo grade" data-reveal data-reveal-grupo>
+              <div class="rodape__marca-col">
+                <a class="rodape__marca" href="#hero" aria-label="Solsticio Energía Solar Perú, volver arriba">
+                  <span class="marca-solsticio">
+                    <svg class="marca-solsticio__sol" viewBox="0 0 28 28" aria-hidden="true">
+                      <polygon class="sol-prisma" points="14,3 22,8 25,14 22,20 14,25 6,20 3,14 6,8" />
+                      <circle class="sol-disco" cx="14" cy="14" r="4.2" />
+                      <g class="sol-rayos"><line x1="14" y1="1" x2="14" y2="5" /><line x1="14" y1="23" x2="14" y2="27" /><line x1="1" y1="14" x2="5" y2="14" /><line x1="23" y1="14" x2="27" y2="14" /></g>
+                    </svg>
+                    solsticio
+                  </span>
+                  <span class="mono">Solar · Perú</span>
+                </a>
+                <p class="rodape__frase">Energía solar fotovoltaica para viviendas, comercios, fundos e industrias en todo el Perú. Desde 2014 con equipo técnico propio e ingenieros colegiados.</p>
+                <ul class="rodape__numeros"><li><b class="num">1.400+</b> <span class="mono">sistemas en Perú</span></li><li><b class="num">12 MWp</b> <span class="mono">en operación</span></li><li><b class="num">4,9</b> <span class="mono">valoración</span></li></ul>
+              </div>
+
+              <div class="rodape__col rodape__col--empresa">
+                <p class="rodape__tit mono">Empresa</p>
+                <ul class="rodape__lista">
+                  <li>Solsticio Energía Solar S.A.C.</li>
+                  <li>RUC 20601234567</li>
+                  <li>Av. Javier Prado Este 4200 · Surco, Lima</li>
+                  <li>Cobertura en todo el Perú</li>
+                  <li><a class="rodape__link" href="mailto:hola@solsticio.pe">hola@solsticio.pe</a></li>
+                  <li><a class="rodape__link" data-whatsapp="¡Hola! Quiero una cotización solar con Solsticio Perú.">+51 999 000 000</a></li>
+                </ul>
+              </div>
+
+              <nav class="rodape__col rodape__col--nav" aria-label="Secciones de la página">
+                <p class="rodape__tit mono">Secciones</p>
+                <ul class="rodape__nav">
+                  <li><a href="#hero"><span class="mono">01</span> Inicio</a></li>
+                  <li><a href="#conta"><span class="mono">02</span> El recibo</a></li>
+                  <li><a href="#simulador"><span class="mono">03</span> Simulador</a></li>
+                  <li><a href="#dia"><span class="mono">04</span> Cómo funciona</a></li>
+                  <li><a href="#placa"><span class="mono">05</span> El panel</a></li>
+                  <li><a href="#obra"><span class="mono">06</span> Instalación</a></li>
+                  <li><a href="#app"><span class="mono">07</span> App móvil</a></li>
+                  <li><a href="#projetos"><span class="mono">08</span> Proyectos</a></li>
+                  <li><a href="#investimento"><span class="mono">09</span> Inversión</a></li>
+                  <li><a href="#faq"><span class="mono">10</span> Dudas</a></li>
+                </ul>
+              </nav>
+
+              <div class="rodape__col rodape__col--fale">
+                <p class="rodape__tit mono">Contacto directo</p>
+                <a class="btn btn--sm btn--claro" data-whatsapp="¡Hola! Quiero solicitar una cotización de energía solar en Perú."><span class="btn__rotulo">Escribir por WhatsApp</span><svg class="btn__seta" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12 12 4M5.5 4H12v6.5" /></svg></a>
+                <p class="rodape__horario">Visita técnica gratuita con dron.<br />Lunes a viernes, 8:30 a 18:30.<br />Sábados, 9:00 a 13:00.</p>
+              </div>
+            </div>
+
+            <div class="rodape__base">
+              <p class="rodape__copy">© 2026 Solsticio Energía Solar S.A.C.</p>
+              <p class="rodape__credito">Desarrollado por <strong>Medium Creativo</strong></p>
+              <p class="rodape__aviso">Las simulaciones en Soles y casos de Perú son estimaciones técnicas referenciales.</p>
+              <a class="rodape__subir" href="#hero">Volver arriba <span aria-hidden="true">↑</span></a>
+            </div>
+          </div>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>

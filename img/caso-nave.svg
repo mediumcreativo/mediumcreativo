@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2c3e55"/>
+      <stop offset="45%" stop-color="#5d6e7e"/>
+      <stop offset="80%" stop-color="#d4935a"/>
+      <stop offset="100%" stop-color="#f2b979"/>
+    </linearGradient>
+    <linearGradient id="asphalt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c2d30"/>
+      <stop offset="100%" stop-color="#1b1c1e"/>
+    </linearGradient>
+    <linearGradient id="roofTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9ca3ab"/>
+      <stop offset="100%" stop-color="#6c737c"/>
+    </linearGradient>
+    <linearGradient id="wallLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d7d2c9"/>
+      <stop offset="100%" stop-color="#a8a298"/>
+    </linearGradient>
+    <linearGradient id="wallRight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b8780"/>
+      <stop offset="100%" stop-color="#5c5953"/>
+    </linearGradient>
+    <linearGradient id="panelSurf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1c2c52"/>
+      <stop offset="50%" stop-color="#111a33"/>
+      <stop offset="100%" stop-color="#223562"/>
+    </linearGradient>
+    <linearGradient id="sunGlint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffd9a3" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="rib" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="skewY(-14) skewX(38)">
+      <line x1="0" y1="0" x2="0" y2="16" stroke="#ffffff22" stroke-width="2"/>
+    </pattern>
+    <pattern id="solarGrid" width="22" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
+      <rect width="20" height="12" fill="url(#panelSurf)" stroke="#8da6e844" stroke-width="0.6"/>
+      <line x1="10" y1="0" x2="10" y2="12" stroke="#ffffff22" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Cielo atardecer industrial -->
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <circle cx="1020" cy="180" r="190" fill="#ffb86c" opacity="0.22"/>
+  <circle cx="1020" cy="180" r="72" fill="#ffe1b0" opacity="0.4"/>
+
+  <!-- Terreno y explanada logística -->
+  <polygon points="0,340 1200,260 1200,900 0,900" fill="url(#asphalt)"/>
+  <polygon points="0,340 1200,260 1200,340 0,430" fill="#4f5845"/>
+
+  <!-- Marcas viales del patio -->
+  <g stroke="#d9d2c3" stroke-width="2" opacity="0.35">
+    <line x1="80" y1="740" x2="480" y2="850" stroke-dasharray="18 14"/>
+    <line x1="160" y1="690" x2="540" y2="790"/>
+    <line x1="250" y1="650" x2="620" y2="750"/>
+  </g>
+
+  <!-- Sombra proyectada de la nave -->
+  <polygon points="155,610 850,820 1120,650 1050,510 520,380" fill="#0d0e11" opacity="0.55"/>
+
+  <!-- Estructura principal de la nave logística -->
+  <!-- Pared frontal izquierda (muelles de carga) -->
+  <polygon points="160,415 740,585 740,735 160,550" fill="url(#wallLeft)"/>
+  <!-- Pared lateral derecha -->
+  <polygon points="740,585 1040,410 1040,545 740,735" fill="url(#wallRight)"/>
+
+  <!-- Cubierta metálica enorme -->
+  <polygon points="150,410 510,235 1050,395 740,585" fill="url(#roofTop)" stroke="#d7dde3" stroke-width="2"/>
+  <polygon points="150,410 510,235 1050,395 740,585" fill="url(#rib)"/>
+
+  <!-- Filas masivas de paneles solares sobre la cubierta -->
+  <g>
+    <!-- 7 bloques largos en perspectiva -->
+    <polygon points="485,260 970,404 940,424 455,278" fill="url(#solarGrid)" stroke="#cfd8ee" stroke-width="1.2"/>
+    <polygon points="440,285 925,431 895,451 410,303" fill="url(#solarGrid)" stroke="#cfd8ee" stroke-width="1.2"/>
+    <polygon points="395,310 880,458 850,478 365,328" fill="url(#solarGrid)" stroke="#cfd8ee" stroke-width="1.2"/>
+    <polygon points="350,335 835,485 805,505 320,353" fill="url(#solarGrid)" stroke="#cfd8ee" stroke-width="1.2"/>
+    <polygon points="305,360 790,512 760,532 275,378" fill="url(#solarGrid)" stroke="#cfd8ee" stroke-width="1.2"/>
+    <polygon points="260,385 745,539 715,559 230,403" fill="url(#solarGrid)" stroke="#cfd8ee" stroke-width="1.2"/>
+    <!-- Reflejo solar cruzando la cubierta -->
+    <polygon points="150,410 510,235 1050,395 740,585" fill="url(#sunGlint)"/>
+  </g>
+
+  <!-- Muelles de carga y puertas seccionales -->
+  <g fill="#2b2d31" stroke="#484b52" stroke-width="1.5">
+    <polygon points="210,502 258,516 258,582 210,567"/>
+    <polygon points="285,525 333,539 333,606 285,591"/>
+    <polygon points="360,548 408,562 408,630 360,615"/>
+    <polygon points="435,571 483,585 483,654 435,639"/>
+    <polygon points="510,594 558,608 558,678 510,663"/>
+    <polygon points="585,617 633,631 633,702 585,687"/>
+  </g>
+
+  <!-- Camiones de reparto atracados en los muelles -->
+  <g>
+    <!-- Camión 1 -->
+    <polygon points="200,560 250,575 215,645 165,628" fill="#eceae4"/>
+    <polygon points="165,628 215,645 215,685 165,668" fill="#d3cfc6"/>
+    <polygon points="215,645 250,575 250,615 215,685" fill="#9a968e"/>
+    <polygon points="165,668 215,685 215,705 165,688" fill="#e67e22"/>
+    <!-- Camión 2 -->
+    <polygon points="350,606 400,621 365,695 315,678" fill="#f3f1ec"/>
+    <polygon points="315,678 365,695 365,735 315,718" fill="#d8d4cb"/>
+    <polygon points="365,695 400,621 400,661 365,735" fill="#9c9890"/>
+    <polygon points="315,718 365,735 365,755 315,738" fill="#2c3e50"/>
+    <!-- Camión 3 -->
+    <polygon points="500,652 550,667 515,745 465,728" fill="#eceae4"/>
+    <polygon points="465,728 515,745 515,785 465,768" fill="#d3cfc6"/>
+    <polygon points="515,745 550,667 550,707 515,785" fill="#9a968e"/>
+  </g>
+
+  <!-- Inversores industriales en fachada derecha -->
+  <g fill="#f0ece3" stroke="#3a3935" stroke-width="1">
+    <polygon points="785,620 815,602 815,645 785,663"/>
+    <polygon points="830,593 860,575 860,618 830,636"/>
+    <polygon points="875,566 905,548 905,591 875,609"/>
+  </g>
+</svg>
